@@ -31,7 +31,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "DFF"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
@@ -58,7 +58,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "DFF"
+			(property "Description" "1A1"
 				(at 0 3.302 0)
 				(do_not_autoplace)
 				(effects
@@ -213,7 +213,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "DFFR"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
@@ -240,7 +240,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "DFFR"
+			(property "Description" "1A1"
 				(at 0 3.302 0)
 				(do_not_autoplace)
 				(effects
@@ -421,7 +421,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "INV"
 				(at 0 2.794 0)
 				(do_not_autoplace)
 				(effects
@@ -499,7 +499,7 @@
 				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
-					(name "~"
+					(name "I"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -517,7 +517,7 @@
 				(pin output inverted
 					(at 2.54 0 180)
 					(length 2.54)
-					(name "~"
+					(name "O"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -555,13 +555,14 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "NOR2"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
 			(property "Footprint" ""
@@ -582,13 +583,12 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1A1"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "NOR2_0_1"
@@ -681,7 +681,7 @@
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -699,7 +699,7 @@
 				(pin input line
 					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -717,7 +717,7 @@
 				(pin output inverted
 					(at 6.35 0 180)
 					(length 2.54)
-					(name "~"
+					(name "O"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -755,13 +755,14 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "NOR3"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
 			(property "Footprint" ""
@@ -782,13 +783,12 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1A1"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "NOR3_0_1"
@@ -893,7 +893,7 @@
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -911,7 +911,7 @@
 				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
-					(name "~"
+					(name "I2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -929,7 +929,7 @@
 				(pin input line
 					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -947,7 +947,7 @@
 				(pin output inverted
 					(at 6.35 0 180)
 					(length 2.54)
-					(name "~"
+					(name "O"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -985,13 +985,14 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "NOR4"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
 			(property "Footprint" ""
@@ -1012,7 +1013,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1A1"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1159,7 +1160,7 @@
 				(pin input line
 					(at -7.62 5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1177,7 +1178,7 @@
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1195,7 +1196,7 @@
 				(pin input line
 					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1213,7 +1214,7 @@
 				(pin input line
 					(at -7.62 -5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1231,7 +1232,7 @@
 				(pin output inverted
 					(at 6.35 0 180)
 					(length 2.54)
-					(name "~"
+					(name "O"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1269,13 +1270,14 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "NOR5"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
 			(property "Footprint" ""
@@ -1296,13 +1298,12 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1A1"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "NOR5_0_1"
@@ -1455,7 +1456,7 @@
 				(pin input line
 					(at -7.62 5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1473,7 +1474,7 @@
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1491,7 +1492,7 @@
 				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
-					(name "~"
+					(name "I3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1509,7 +1510,7 @@
 				(pin input line
 					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1527,7 +1528,7 @@
 				(pin input line
 					(at -7.62 -5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1545,7 +1546,7 @@
 				(pin output inverted
 					(at 6.35 0 180)
 					(length 2.54)
-					(name "~"
+					(name "O"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1583,13 +1584,14 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "NOR6"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
 			(property "Footprint" ""
@@ -1610,13 +1612,12 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1A1"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "NOR6_0_1"
@@ -1781,7 +1782,7 @@
 				(pin input line
 					(at -7.62 7.62 0)
 					(length 2.54)
-					(name "~"
+					(name "I1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1799,7 +1800,7 @@
 				(pin input line
 					(at -7.62 5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1817,7 +1818,7 @@
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1835,7 +1836,7 @@
 				(pin input line
 					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1853,7 +1854,7 @@
 				(pin input line
 					(at -7.62 -5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1871,7 +1872,7 @@
 				(pin input line
 					(at -7.62 -7.62 0)
 					(length 2.54)
-					(name "~"
+					(name "I6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1889,7 +1890,7 @@
 				(pin output inverted
 					(at 6.35 0 180)
 					(length 2.54)
-					(name "~"
+					(name "O"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1927,13 +1928,14 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "NOR8"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
 			(property "Footprint" ""
@@ -1954,13 +1956,12 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "1A1"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "NOR8_0_1"
@@ -2149,7 +2150,7 @@
 				(pin input line
 					(at -7.62 10.16 0)
 					(length 2.54)
-					(name "~"
+					(name "I1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2167,7 +2168,7 @@
 				(pin input line
 					(at -7.62 7.62 0)
 					(length 2.54)
-					(name "~"
+					(name "I2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2185,7 +2186,7 @@
 				(pin input line
 					(at -7.62 5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2203,7 +2204,7 @@
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2221,7 +2222,7 @@
 				(pin input line
 					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "~"
+					(name "I5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2239,7 +2240,7 @@
 				(pin input line
 					(at -7.62 -5.08 0)
 					(length 2.54)
-					(name "~"
+					(name "I6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2257,7 +2258,7 @@
 				(pin input line
 					(at -7.62 -7.62 0)
 					(length 2.54)
-					(name "~"
+					(name "I7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2275,7 +2276,7 @@
 				(pin input line
 					(at -7.62 -10.16 0)
 					(length 2.54)
-					(name "~"
+					(name "I8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2293,7 +2294,7 @@
 				(pin output inverted
 					(at 6.35 0 180)
 					(length 2.54)
-					(name "~"
+					(name "O"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2331,7 +2332,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "TFF"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
@@ -2358,7 +2359,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "TFF"
+			(property "Description" "1A1"
 				(at 0 3.302 0)
 				(do_not_autoplace)
 				(effects
@@ -2495,7 +2496,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "TFFR"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
@@ -2522,7 +2523,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "TFFR"
+			(property "Description" "1A1"
 				(at 0 3.302 0)
 				(do_not_autoplace)
 				(effects
@@ -2685,7 +2686,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "1A1"
+			(property "Value" "TFFRR"
 				(at 0 0 0)
 				(do_not_autoplace)
 				(effects
@@ -2712,7 +2713,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "TFF"
+			(property "Description" "1A1"
 				(at 0 3.302 0)
 				(do_not_autoplace)
 				(effects
@@ -3056,7 +3057,7 @@
 		(uuid "23064fe0-ac1b-4fec-ac29-5b704b93974f")
 	)
 	(junction
-		(at 44.45 85.09)
+		(at 44.45 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2442076f-9994-4c73-9900-54e273ced8c3")
@@ -3098,7 +3099,7 @@
 		(uuid "2c369053-8819-433c-b8d9-ff2cc0443e09")
 	)
 	(junction
-		(at 44.45 82.55)
+		(at 44.45 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d501d8e-3b0c-4987-9079-9bad17e8de9b")
@@ -3116,7 +3117,7 @@
 		(uuid "3016e670-2911-4401-8fcc-44d9b9bbf397")
 	)
 	(junction
-		(at 77.47 82.55)
+		(at 77.47 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "340a1ba8-2712-4be1-82aa-271a21ad7814")
@@ -3134,13 +3135,19 @@
 		(uuid "3b8a1c7c-2fa6-4810-971b-a12e47683caa")
 	)
 	(junction
+		(at 90.17 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "48d686a0-ba67-448f-82e0-a8f21b517051")
+	)
+	(junction
 		(at 320.04 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "49e1fafd-7247-4430-8432-3de660ff1f45")
 	)
 	(junction
-		(at 44.45 72.39)
+		(at 44.45 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4b0f1a2c-8c88-4375-b04d-a16828d35726")
@@ -3224,13 +3231,13 @@
 		(uuid "73b1814b-9887-4eca-bc80-0b7dfa1da418")
 	)
 	(junction
-		(at 44.45 63.5)
+		(at 44.45 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b982b8e-aedb-4060-8fd9-f5d62e0db61a")
 	)
 	(junction
-		(at 77.47 85.09)
+		(at 77.47 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c80912e-e2bf-4447-b830-d207b85f01ec")
@@ -3300,6 +3307,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "adf1f773-a28d-408d-b700-003d97eac1fc")
+	)
+	(junction
+		(at 82.55 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4f74c82-fef7-4834-b772-d8ded2dcea9e")
 	)
 	(junction
 		(at 292.1 166.37)
@@ -3412,6 +3425,10 @@
 		(uuid "1729eb16-3327-40d1-ae1e-6c1fc7c893cd")
 	)
 	(no_connect
+		(at 86.36 48.26)
+		(uuid "29e2a1d6-c9d0-4e4a-a4f4-8ae77eebcb67")
+	)
+	(no_connect
 		(at 162.56 158.75)
 		(uuid "2e084d91-62be-491d-8530-c81701293d8c")
 	)
@@ -3432,7 +3449,7 @@
 		(uuid "abe8e706-7618-43cd-9500-ddb476b7c769")
 	)
 	(no_connect
-		(at 67.31 63.5)
+		(at 67.31 69.85)
 		(uuid "e28202f4-1f1a-4060-9674-22aed07f80db")
 	)
 	(no_connect
@@ -3485,7 +3502,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 82.55) (xy 77.47 82.55)
+			(xy 44.45 96.52) (xy 77.47 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3535,7 +3552,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 53.34) (xy 74.93 53.34)
+			(xy 90.17 53.34) (xy 74.93 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3545,7 +3562,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 77.47) (xy 59.69 77.47)
+			(xy 41.91 83.82) (xy 59.69 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3675,16 +3692,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 48.26) (xy 87.63 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "105ede74-8c8c-4fa6-b038-f7d3c66e1aa2")
-	)
-	(wire
-		(pts
 			(xy 201.93 158.75) (xy 201.93 232.41)
 		)
 		(stroke
@@ -3805,7 +3812,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 53.34) (xy 74.93 64.77)
+			(xy 74.93 53.34) (xy 74.93 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3855,7 +3862,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 64.77) (xy 72.39 58.42)
+			(xy 72.39 64.77) (xy 72.39 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4035,7 +4042,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 72.39) (xy 44.45 63.5)
+			(xy 44.45 78.74) (xy 44.45 69.85)
 		)
 		(stroke
 			(width 0)
@@ -4055,7 +4062,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 85.09) (xy 87.63 85.09)
+			(xy 77.47 99.06) (xy 87.63 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4185,7 +4192,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 82.55) (xy 77.47 85.09)
+			(xy 77.47 96.52) (xy 77.47 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4365,7 +4372,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 72.39) (xy 44.45 72.39)
+			(xy 41.91 78.74) (xy 44.45 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4385,7 +4392,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 58.42) (xy 54.61 58.42)
+			(xy 52.07 64.77) (xy 54.61 64.77)
 		)
 		(stroke
 			(width 0)
@@ -4425,7 +4432,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 82.55) (xy 44.45 85.09)
+			(xy 44.45 96.52) (xy 44.45 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4805,6 +4812,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 77.47) (xy 82.55 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5830e2e1-ea35-4589-833e-63e50a42068b")
+	)
+	(wire
+		(pts
 			(xy 185.42 204.47) (xy 185.42 234.95)
 		)
 		(stroke
@@ -4905,7 +4922,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 85.09) (xy 87.63 63.5)
+			(xy 87.63 99.06) (xy 87.63 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4995,7 +5012,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 72.39) (xy 44.45 82.55)
+			(xy 44.45 78.74) (xy 44.45 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5045,7 +5062,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 63.5) (xy 25.4 63.5)
+			(xy 29.21 69.85) (xy 25.4 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5075,7 +5092,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 63.5) (xy 44.45 63.5)
+			(xy 39.37 69.85) (xy 44.45 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5125,7 +5142,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 85.09) (xy 44.45 85.09)
+			(xy 25.4 99.06) (xy 44.45 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5155,7 +5172,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 74.93) (xy 27.94 74.93)
+			(xy 25.4 81.28) (xy 27.94 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5515,7 +5532,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 60.96) (xy 82.55 64.77)
+			(xy 82.55 60.96) (xy 82.55 77.47)
 		)
 		(stroke
 			(width 0)
@@ -5965,6 +5982,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 77.47) (xy 82.55 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9e8893d-c089-4491-a431-82c4625b3dd4")
+	)
+	(wire
+		(pts
 			(xy 220.98 252.73) (xy 226.06 252.73)
 		)
 		(stroke
@@ -6145,13 +6172,23 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 85.09) (xy 77.47 124.46)
+			(xy 77.47 99.06) (xy 77.47 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b434538f-8597-416f-bad6-a26de07aeb70")
+	)
+	(wire
+		(pts
+			(xy 90.17 45.72) (xy 90.17 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4afc8f4-6138-45d1-9792-84f6ce50e93d")
 	)
 	(wire
 		(pts
@@ -6165,7 +6202,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 58.42) (xy 67.31 58.42)
+			(xy 72.39 64.77) (xy 67.31 64.77)
 		)
 		(stroke
 			(width 0)
@@ -6255,7 +6292,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 77.47) (xy 59.69 111.76)
+			(xy 59.69 83.82) (xy 59.69 111.76)
 		)
 		(stroke
 			(width 0)
@@ -6385,6 +6422,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 74.93) (xy 60.96 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5ffe3a6-2248-447c-b292-33a999046bde")
+	)
+	(wire
+		(pts
 			(xy 331.47 195.58) (xy 331.47 205.74)
 		)
 		(stroke
@@ -6465,7 +6512,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 55.88) (xy 77.47 64.77)
+			(xy 77.47 55.88) (xy 77.47 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6625,7 +6672,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 63.5) (xy 54.61 63.5)
+			(xy 44.45 69.85) (xy 54.61 69.85)
 		)
 		(stroke
 			(width 0)
@@ -6705,7 +6752,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 58.42) (xy 80.01 64.77)
+			(xy 80.01 58.42) (xy 80.01 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6945,7 +6992,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 78.74) (xy 77.47 82.55)
+			(xy 77.47 92.71) (xy 77.47 96.52)
 		)
 		(stroke
 			(width 0)
@@ -6965,7 +7012,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 85.09) (xy 44.45 120.65)
+			(xy 44.45 99.06) (xy 44.45 120.65)
 		)
 		(stroke
 			(width 0)
@@ -7042,16 +7089,6 @@
 			(type default)
 		)
 		(uuid "f44784e0-5605-4268-95df-e3cadad094a3")
-	)
-	(wire
-		(pts
-			(xy 86.36 48.26) (xy 87.63 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f479fb6d-e846-494b-b4ed-de37cba71689")
 	)
 	(wire
 		(pts
@@ -7264,7 +7301,7 @@
 		(uuid "1129ab12-e01a-43c3-931d-cb76a1f5eb33")
 	)
 	(label "VS"
-		(at 54.61 77.47 0)
+		(at 54.61 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7442,16 +7479,6 @@
 			(justify left bottom)
 		)
 		(uuid "3a22ce4b-cbdb-4e51-826f-ef9b8bc70e46")
-	)
-	(label "CK3BAR"
-		(at 74.93 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3ed74149-dddf-4939-aef7-ece402010c39")
 	)
 	(label "CK5BAR"
 		(at 80.01 58.42 0)
@@ -7854,7 +7881,7 @@
 		(uuid "99fb27ca-d147-433c-9e62-5320fcb72f85")
 	)
 	(label "LS"
-		(at 77.47 80.01 0)
+		(at 77.47 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8104,7 +8131,7 @@
 		(uuid "e59ef4c4-31c5-4dc0-a612-693026a78617")
 	)
 	(label "LSFF1"
-		(at 67.31 58.42 0)
+		(at 67.31 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8223,6 +8250,16 @@
 		)
 		(uuid "f8ed8f66-e55f-43c4-a1a0-0ea9ddde9a33")
 	)
+	(label "M8"
+		(at 74.93 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9fa6315-1b13-4331-b2e6-74ca6d774811")
+	)
 	(label "GMODEINV"
 		(at 306.07 60.96 180)
 		(effects
@@ -8320,7 +8357,7 @@
 	)
 	(hierarchical_label "LS"
 		(shape output)
-		(at 25.4 85.09 180)
+		(at 25.4 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8375,7 +8412,7 @@
 	)
 	(hierarchical_label "HSB"
 		(shape output)
-		(at 25.4 63.5 180)
+		(at 25.4 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8386,7 +8423,7 @@
 	)
 	(hierarchical_label "CSYNCB"
 		(shape output)
-		(at 25.4 74.93 180)
+		(at 25.4 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8491,7 +8528,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFF"
 			(at 118.11 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8518,7 +8555,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFF"
+		(property "Description" "1A1"
 			(at 118.11 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8564,7 +8601,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 219.71 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8591,7 +8628,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 219.71 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8640,7 +8677,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "DFFR"
 			(at 91.44 121.92 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8667,7 +8704,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DFFR"
+		(property "Description" "1A1"
 			(at 91.44 118.618 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8719,7 +8756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 64.77 114.554 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8855,13 +8892,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 310.134 104.394 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -8882,13 +8920,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 311.15 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -8910,17 +8947,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Primitives:NOR5")
-		(at 77.47 72.39 270)
+		(lib_id "Primitives:DFFR")
+		(at 60.96 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "348519e5-6eb9-4752-b9ac-5c53b47dbd52")
-		(property "Reference" "U70"
-			(at 85.09 67.31 0)
+		(uuid "321cdd3b-554d-4602-9ff7-9bec4d0b2d11")
+		(property "Reference" "U3"
+			(at 55.88 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8928,8 +8965,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
-			(at 77.47 72.39 0)
+		(property "Value" "DFFR"
+			(at 60.96 67.31 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -8938,7 +8975,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 72.39 0)
+			(at 60.96 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8947,7 +8984,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 72.39 0)
+			(at 60.96 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8955,13 +8992,92 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 77.47 72.39 0)
+		(property "Description" "1A1"
+			(at 60.96 64.008 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "878e5bce-3986-4ee9-abb7-d56766292a24")
+		)
+		(pin "4"
+			(uuid "c8b56acc-bc64-4842-8182-12f5ec1bbb26")
+		)
+		(pin "1"
+			(uuid "cb5d3bed-01ea-4c0f-9f0d-4a33ccbd88e4")
+		)
+		(pin "5"
+			(uuid "cb6473e7-2c58-485d-b651-c79abaf967d1")
+		)
+		(pin "2"
+			(uuid "5ae82af2-a0f9-4df5-9423-31d14355e8e0")
+		)
+		(instances
+			(project ""
+				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/11f1dc7c-bf56-41c1-b1a9-e615a076c49b"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Primitives:NOR5")
+		(at 77.47 86.36 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "348519e5-6eb9-4752-b9ac-5c53b47dbd52")
+		(property "Reference" "U70"
+			(at 85.09 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Value" "NOR5"
+			(at 77.47 86.36 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1A1"
+			(at 77.47 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9010,7 +9126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "DFF"
 			(at 311.15 92.71 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9037,7 +9153,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DFF"
+		(property "Description" "1A1"
 			(at 311.15 89.408 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9086,7 +9202,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 118.11 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9113,7 +9229,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 118.11 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9162,13 +9278,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 314.706 180.594 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -9189,13 +9306,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 314.96 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -9235,7 +9351,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 80.01 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9262,7 +9378,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 80.01 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9311,7 +9427,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 60.96 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9338,7 +9454,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 60.96 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9387,7 +9503,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 175.26 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9414,7 +9530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 175.26 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9446,7 +9562,7 @@
 	)
 	(symbol
 		(lib_id "Primitives:NOR2")
-		(at 34.29 74.93 0)
+		(at 34.29 81.28 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9455,7 +9571,7 @@
 		(dnp no)
 		(uuid "4c3603c3-3204-478e-8830-e45c76e7f48c")
 		(property "Reference" "U64"
-			(at 39.37 67.31 0)
+			(at 39.37 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9463,17 +9579,18 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
-			(at 35.306 74.676 0)
+		(property "Value" "NOR2"
+			(at 35.306 81.026 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 34.29 74.93 0)
+			(at 34.29 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9482,7 +9599,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 74.93 0)
+			(at 34.29 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9490,13 +9607,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 34.29 74.93 0)
+		(property "Description" "1A1"
+			(at 34.29 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -9536,13 +9652,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 345.694 72.644 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -9563,13 +9680,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 346.71 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -9609,7 +9725,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "DFF"
 			(at 346.71 88.9 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9636,7 +9752,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DFF"
+		(property "Description" "1A1"
 			(at 346.71 85.598 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9685,7 +9801,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFF"
 			(at 99.06 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9712,7 +9828,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFF"
+		(property "Description" "1A1"
 			(at 99.06 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9759,7 +9875,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 279.4 163.576 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9829,13 +9945,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR3"
 			(at 213.36 95.25 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -9856,13 +9973,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 213.36 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9904,7 +10020,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 147.574 259.08 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9974,13 +10090,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 200.66 81.28 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -10001,13 +10118,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 200.66 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10047,13 +10163,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR3"
 			(at 290.83 135.89 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -10074,13 +10191,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 290.83 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10123,7 +10239,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 176.53 232.156 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10193,13 +10309,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR8"
 			(at 260.35 237.49 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -10220,16 +10337,15 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 260.35 237.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(pin "4"
+		(pin "3"
 			(uuid "29d286e6-203d-4537-a0f8-3ab24d9596da")
 		)
 		(pin "7"
@@ -10238,7 +10354,7 @@
 		(pin "8"
 			(uuid "e3ccdde9-a976-4be5-afa3-0af1f9c67249")
 		)
-		(pin "3"
+		(pin "4"
 			(uuid "1114a1c9-99de-4503-9049-3d8962c19462")
 		)
 		(pin "9"
@@ -10284,7 +10400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 323.85 193.04 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10311,7 +10427,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 323.85 189.738 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10359,13 +10475,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR6"
 			(at 260.35 265.43 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -10386,19 +10503,18 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 260.35 265.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
 			(uuid "7ce8d64d-10fa-4473-ac7d-eb1eac073543")
 		)
-		(pin "6"
+		(pin "7"
 			(uuid "d4bb3e15-4789-422e-82ee-7f21ec60838b")
 		)
 		(pin "5"
@@ -10410,7 +10526,7 @@
 		(pin "4"
 			(uuid "74a6ea99-df47-46bd-85b3-771e188d07cf")
 		)
-		(pin "7"
+		(pin "6"
 			(uuid "63c39642-2fdf-414c-9b90-ef0da1571736")
 		)
 		(pin "1"
@@ -10444,7 +10560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 176.53 173.736 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10514,7 +10630,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 262.89 105.156 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10584,7 +10700,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 233.68 249.936 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10654,7 +10770,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFF"
 			(at 137.16 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10681,7 +10797,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFF"
+		(property "Description" "1A1"
 			(at 137.16 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10727,13 +10843,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR3"
 			(at 313.69 78.74 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -10754,13 +10871,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 313.69 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10803,7 +10919,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 342.9 193.04 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10830,7 +10946,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 342.9 189.738 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10879,13 +10995,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 364.744 200.914 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -10906,13 +11023,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 365.76 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -10952,7 +11068,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 232.41 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -10979,7 +11095,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 232.41 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11028,7 +11144,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 238.76 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11055,7 +11171,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 238.76 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11104,7 +11220,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 200.66 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11131,7 +11247,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 200.66 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11180,13 +11296,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 278.384 101.854 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -11207,13 +11324,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 279.4 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -11253,7 +11369,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 197.866 64.77 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11323,7 +11439,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 99.06 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11350,7 +11466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 99.06 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11399,7 +11515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 137.16 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11426,7 +11542,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 137.16 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11475,7 +11591,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFRR"
 			(at 257.81 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11502,7 +11618,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFF"
+		(property "Description" "1A1"
 			(at 257.81 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11554,13 +11670,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR6"
 			(at 260.35 209.55 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -11581,13 +11698,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 260.35 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11596,10 +11712,10 @@
 		(pin "2"
 			(uuid "2cf4e2c7-77a8-4195-9d45-4991326e75d6")
 		)
-		(pin "7"
+		(pin "6"
 			(uuid "4ac053f6-00e2-469e-9622-126d51ac3b41")
 		)
-		(pin "6"
+		(pin "7"
 			(uuid "41e954b1-af9a-42c2-a484-e9c251d671f1")
 		)
 		(pin "5"
@@ -11639,7 +11755,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 47.244 128.27 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11709,13 +11825,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR3"
 			(at 347.98 101.6 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -11736,13 +11853,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 347.98 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11785,13 +11901,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 282.194 181.864 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -11812,13 +11929,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 283.21 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -11858,13 +11974,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 111.506 73.914 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -11885,13 +12002,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 111.76 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -11931,7 +12047,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 156.21 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -11958,7 +12074,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 156.21 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12007,7 +12123,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFF"
 			(at 60.96 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12034,7 +12150,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFF"
+		(property "Description" "1A1"
 			(at 60.96 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12080,13 +12196,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 116.586 136.906 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -12107,13 +12224,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 115.57 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -12153,7 +12269,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 366.776 109.22 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12223,7 +12339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 194.31 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12250,7 +12366,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 194.31 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12299,13 +12415,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR4"
 			(at 313.69 66.04 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -12326,7 +12443,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 313.69 66.04 0)
 			(effects
 				(font
@@ -12378,7 +12495,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFF"
 			(at 80.01 45.72 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12405,7 +12522,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFF"
+		(property "Description" "1A1"
 			(at 80.01 42.418 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12451,13 +12568,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR3"
 			(at 311.15 119.38 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -12478,13 +12596,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 311.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12527,7 +12644,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 274.32 145.796 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12579,82 +12696,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Primitives:DFF")
-		(at 60.96 60.96 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c63fd6cd-ca79-46e9-84fe-46119a4b772b")
-		(property "Reference" "U67"
-			(at 55.88 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "1A1"
-			(at 60.96 60.96 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.96 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "DFF"
-			(at 60.96 57.658 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8789fa36-6eed-45fc-9781-a3eae5e5788b")
-		)
-		(pin "1"
-			(uuid "7e4dfa4d-153f-40d5-9e29-d604e8f8b412")
-		)
-		(pin "3"
-			(uuid "ba1d3468-dffc-4d87-bf2f-4465d9f5e807")
-		)
-		(pin "4"
-			(uuid "cc740c48-43dc-4e42-9407-8176a5abfa1e")
-		)
-		(instances
-			(project "ElectronULA"
-				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/11f1dc7c-bf56-41c1-b1a9-e615a076c49b"
-					(reference "U67")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Primitives:INV")
 		(at 227.33 91.44 90)
 		(unit 1)
@@ -12673,7 +12714,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 224.536 91.44 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12726,7 +12767,7 @@
 	)
 	(symbol
 		(lib_id "Primitives:INV")
-		(at 31.75 63.5 180)
+		(at 31.75 69.85 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12735,7 +12776,7 @@
 		(fields_autoplaced yes)
 		(uuid "c716041b-87ec-474d-b552-1bfc69d44900")
 		(property "Reference" "U63"
-			(at 36.83 71.12 0)
+			(at 36.83 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12743,8 +12784,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
-			(at 31.75 66.294 0)
+		(property "Value" "INV"
+			(at 31.75 72.644 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -12753,7 +12794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 63.5 0)
+			(at 31.75 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12762,7 +12803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 63.5 0)
+			(at 31.75 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12771,7 +12812,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 31.75 63.5 0)
+			(at 31.75 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12813,7 +12854,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "INV"
 			(at 280.67 262.636 0)
 			(do_not_autoplace yes)
 			(effects
@@ -12866,7 +12907,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 52.07 58.42 0)
+		(at 52.07 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12875,7 +12916,7 @@
 		(fields_autoplaced yes)
 		(uuid "dc6b3632-f343-4501-ab27-30d67426d9cc")
 		(property "Reference" "#PWR03"
-			(at 52.07 62.23 0)
+			(at 52.07 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12884,7 +12925,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 52.07 53.34 0)
+			(at 52.07 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12892,7 +12933,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 58.42 0)
+			(at 52.07 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12901,7 +12942,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 58.42 0)
+			(at 52.07 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12910,7 +12951,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 52.07 58.42 0)
+			(at 52.07 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12949,13 +12990,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR5"
 			(at 260.35 179.07 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -12976,13 +13018,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 260.35 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13031,13 +13072,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 282.194 197.104 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -13058,13 +13100,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 283.21 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -13104,7 +13145,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "TFFR"
 			(at 213.36 156.21 0)
 			(do_not_autoplace yes)
 			(effects
@@ -13131,7 +13172,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TFFR"
+		(property "Description" "1A1"
 			(at 213.36 152.908 0)
 			(do_not_autoplace yes)
 			(effects
@@ -13180,13 +13221,14 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "1A1"
+		(property "Value" "NOR2"
 			(at 114.046 90.424 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -13207,13 +13249,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1A1"
 			(at 114.3 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
