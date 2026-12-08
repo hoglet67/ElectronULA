@@ -1,21 +1,21 @@
 [*]
 [*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
-[*] Tue Dec  8 20:40:57 2026
+[*] Tue Dec  8 22:20:26 2026
 [*]
 [dumpfile] "/home/dmb/git/hoglet67/ElectronULA/simulation/dump.vcd"
-[dumpfile_mtime] "Tue Dec  8 20:34:41 2026"
-[dumpfile_size] 72957441
+[dumpfile_mtime] "Tue Dec  8 22:19:09 2026"
+[dumpfile_size] 187285328
 [savefile] "/home/dmb/git/hoglet67/ElectronULA/simulation/signals.gtkw"
-[timestart] 20006233000
+[timestart] 20002870000
 [size] 1854 1121
 [pos] -1 -1
-*-19.499996 20008682500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+*-20.399996 20008682500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 [treeopen] ElectronULA_tb.
 [treeopen] ElectronULA_tb.UUT.
 [sst_width] 286
 [signals_width] 347
 [sst_expanded] 1
-[sst_vpaned_height] 315
+[sst_vpaned_height] 299
 @28
 ElectronULA_tb.UUT.S16MX
 ElectronULA_tb.UUT.Sheet9_S1MB
@@ -37,5 +37,22 @@ ElectronULA_tb.UUT.Sheet7_VA3
 ElectronULA_tb.UUT.Sheet7_CNTWH
 ElectronULA_tb.UUT.Sheet7_PCPUB
 ElectronULA_tb.UUT.Sheet7_ADDWIB
+ElectronULA_tb.UUT.Sheet9_BYTERATE
+ElectronULA_tb.UUT.Sheet9_C1
+ElectronULA_tb.UUT.Sheet9_C2
+ElectronULA_tb.UUT.Sheet9_LOAD
+ElectronULA_tb.UUT.Sheet9_M160B
+ElectronULA_tb.UUT.Sheet9_M320B
+ElectronULA_tb.UUT.Sheet9_M640B
+ElectronULA_tb.UUT.Sheet9_MS0
+ElectronULA_tb.UUT.Sheet9_MS1
+ElectronULA_tb.UUT.Sheet9_MS2
+ElectronULA_tb.UUT.Sheet9_MS3
+ElectronULA_tb.UUT.Sheet9_MS5
+ElectronULA_tb.UUT.Sheet9_MS6
+ElectronULA_tb.UUT.Sheet9_PIXELRATE
+ElectronULA_tb.UUT.Sheet9_RASB
+ElectronULA_tb.UUT.Sheet9_S16COLB
+ElectronULA_tb.UUT.Sheet9_S40COLB
 [pattern_trace] 1
 [pattern_trace] 0

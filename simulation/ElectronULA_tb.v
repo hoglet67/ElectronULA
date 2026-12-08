@@ -2,7 +2,9 @@
 
 
 module ElectronULA_tb ();
-   reg GMODE = 1'b0;
+   reg M0 = 1'b0;
+   reg M1 = 1'b0;
+   reg M2 = 1'b0;
    reg S16MX = 1'b1;
    reg TST = 1'b0;
 
@@ -19,7 +21,9 @@ module ElectronULA_tb ();
    ElectronULA UUT
      (
       .S16MX(S16MX),
-      .GMODE(GMODE),
+      .M0(M0),
+      .M1(M1),
+      .M2(M2),
       .TST(TST)
       );
 endmodule
