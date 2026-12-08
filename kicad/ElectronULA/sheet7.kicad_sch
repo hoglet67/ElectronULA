@@ -428,6 +428,7 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
 			(property "Footprint" ""
@@ -448,13 +449,13 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
+			(property "Description" "1A1"
+				(at -2.794 0 0)
+				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "INV_0_1"
@@ -585,6 +586,7 @@
 			)
 			(property "Description" "1A1"
 				(at 0 0 0)
+				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -785,6 +787,7 @@
 			)
 			(property "Description" "1A1"
 				(at 0 0 0)
+				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1015,11 +1018,11 @@
 			)
 			(property "Description" "1A1"
 				(at 0 0 0)
+				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "NOR4_0_1"
@@ -1300,6 +1303,7 @@
 			)
 			(property "Description" "1A1"
 				(at 0 0 0)
+				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1614,6 +1618,7 @@
 			)
 			(property "Description" "1A1"
 				(at 0 0 0)
+				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1958,6 +1963,7 @@
 			)
 			(property "Description" "1A1"
 				(at 0 0 0)
+				(do_not_autoplace)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -7350,7 +7356,7 @@
 		)
 		(uuid "18f60ba5-5ebe-44f8-84ce-d21393d57f31")
 	)
-	(label "1M"
+	(label "S1M"
 		(at 304.8 95.25 180)
 		(effects
 			(font
@@ -8200,7 +8206,7 @@
 		)
 		(uuid "ec141a78-1b5a-4052-9aa2-13ca111f2297")
 	)
-	(label "M2"
+	(label "SM2"
 		(at 54.61 45.72 180)
 		(effects
 			(font
@@ -8344,7 +8350,7 @@
 		)
 		(uuid "2f84e921-4bbd-4a4e-b55d-3e37bf6f5145")
 	)
-	(hierarchical_label "1M"
+	(hierarchical_label "S1M"
 		(shape input)
 		(at 381 124.46 0)
 		(effects
@@ -8465,7 +8471,7 @@
 		)
 		(uuid "af1a8695-d5fc-4fde-b521-802ec7651011")
 	)
-	(hierarchical_label "M2"
+	(hierarchical_label "SM2"
 		(shape input)
 		(at 25.4 45.72 180)
 		(effects
@@ -8783,13 +8789,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 64.77 111.76 0)
+		(property "Description" "1A1"
+			(at 67.564 111.76 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8922,6 +8928,7 @@
 		)
 		(property "Description" "1A1"
 			(at 311.15 104.14 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9074,6 +9081,7 @@
 		)
 		(property "Description" "1A1"
 			(at 77.47 86.36 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9308,6 +9316,7 @@
 		)
 		(property "Description" "1A1"
 			(at 314.96 181.61 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9609,6 +9618,7 @@
 		)
 		(property "Description" "1A1"
 			(at 34.29 81.28 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9682,6 +9692,7 @@
 		)
 		(property "Description" "1A1"
 			(at 346.71 72.39 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9902,13 +9913,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 279.4 166.37 0)
+		(property "Description" "1A1"
+			(at 282.194 166.37 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9975,6 +9986,7 @@
 		)
 		(property "Description" "1A1"
 			(at 213.36 95.25 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10047,13 +10059,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 144.78 259.08 0)
+		(property "Description" "1A1"
+			(at 144.78 256.286 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10120,6 +10132,7 @@
 		)
 		(property "Description" "1A1"
 			(at 200.66 81.28 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10193,6 +10206,7 @@
 		)
 		(property "Description" "1A1"
 			(at 290.83 135.89 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10266,13 +10280,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 176.53 234.95 0)
+		(property "Description" "1A1"
+			(at 173.736 234.95 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10339,6 +10353,7 @@
 		)
 		(property "Description" "1A1"
 			(at 260.35 237.49 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10505,6 +10520,7 @@
 		)
 		(property "Description" "1A1"
 			(at 260.35 265.43 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10587,13 +10603,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 176.53 176.53 0)
+		(property "Description" "1A1"
+			(at 173.736 176.53 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10657,13 +10673,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 262.89 107.95 0)
+		(property "Description" "1A1"
+			(at 260.096 107.95 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10727,13 +10743,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 233.68 252.73 0)
+		(property "Description" "1A1"
+			(at 230.886 252.73 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10873,6 +10889,7 @@
 		)
 		(property "Description" "1A1"
 			(at 313.69 78.74 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11025,6 +11042,7 @@
 		)
 		(property "Description" "1A1"
 			(at 365.76 200.66 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11326,6 +11344,7 @@
 		)
 		(property "Description" "1A1"
 			(at 279.4 101.6 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11396,13 +11415,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 200.66 64.77 0)
+		(property "Description" "1A1"
+			(at 200.66 67.564 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -11700,6 +11719,7 @@
 		)
 		(property "Description" "1A1"
 			(at 260.35 209.55 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11782,13 +11802,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 44.45 128.27 0)
+		(property "Description" "1A1"
+			(at 44.45 125.476 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11855,6 +11875,7 @@
 		)
 		(property "Description" "1A1"
 			(at 347.98 101.6 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11931,6 +11952,7 @@
 		)
 		(property "Description" "1A1"
 			(at 283.21 181.61 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12004,6 +12026,7 @@
 		)
 		(property "Description" "1A1"
 			(at 111.76 74.93 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12226,6 +12249,7 @@
 		)
 		(property "Description" "1A1"
 			(at 115.57 137.16 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12296,13 +12320,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 369.57 109.22 0)
+		(property "Description" "1A1"
+			(at 369.57 112.014 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12445,11 +12469,11 @@
 		)
 		(property "Description" "1A1"
 			(at 313.69 66.04 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12598,6 +12622,7 @@
 		)
 		(property "Description" "1A1"
 			(at 311.15 119.38 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12671,13 +12696,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 274.32 148.59 0)
+		(property "Description" "1A1"
+			(at 271.526 148.59 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12741,13 +12766,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 227.33 91.44 0)
+		(property "Description" "1A1"
+			(at 227.33 94.234 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -12811,13 +12836,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 31.75 69.85 0)
+		(property "Description" "1A1"
+			(at 34.544 69.85 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12881,13 +12906,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 280.67 265.43 0)
+		(property "Description" "1A1"
+			(at 277.876 265.43 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13020,6 +13045,7 @@
 		)
 		(property "Description" "1A1"
 			(at 260.35 179.07 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13102,6 +13128,7 @@
 		)
 		(property "Description" "1A1"
 			(at 283.21 196.85 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13251,6 +13278,7 @@
 		)
 		(property "Description" "1A1"
 			(at 114.3 91.44 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)

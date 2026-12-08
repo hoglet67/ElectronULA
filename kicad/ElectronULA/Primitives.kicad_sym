@@ -419,6 +419,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
@@ -439,13 +440,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 0 0 0)
+		(property "Description" "1A1"
+			(at -2.794 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "INV_0_1"
@@ -576,6 +577,7 @@
 		)
 		(property "Description" "1A1"
 			(at 0 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -776,6 +778,7 @@
 		)
 		(property "Description" "1A1"
 			(at 0 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1006,11 +1009,11 @@
 		)
 		(property "Description" "1A1"
 			(at 0 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "NOR4_0_1"
@@ -1291,6 +1294,7 @@
 		)
 		(property "Description" "1A1"
 			(at 0 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1605,6 +1609,7 @@
 		)
 		(property "Description" "1A1"
 			(at 0 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1949,6 +1954,7 @@
 		)
 		(property "Description" "1A1"
 			(at 0 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2323,6 +2329,7 @@
 		)
 		(property "Description" "1A1"
 			(at 0 0 0)
+			(do_not_autoplace)
 			(effects
 				(font
 					(size 1.27 1.27)
