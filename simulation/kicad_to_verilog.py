@@ -1,6 +1,8 @@
 import argparse, re, sys
 from pathlib import Path
 
+SKIP_REF_RE = re.compile(r'^(?:R|RN|J|P|CN|CON|X)\d+', re.IGNORECASE)
+
 def tokenize(text):
     text = re.sub(r'(?m)^\s*;.*$', '', text)
     return re.findall(r'\(|\)|"(?:\\.|[^\\"])*"|[^\s()"]+', text)
@@ -62,6 +64,19 @@ def is_global_net(net_block, raw_name):
         return False
     return not raw_name.startswith("/")
 
+def should_skip_component(comp_block, ref):
+    if SKIP_REF_RE.match(ref):
+        return True
+    libsource = find_first(comp_block, "libsource")
+    if libsource:
+        lib_b = find_first(libsource, "lib")
+        part_b = find_first(libsource, "part")
+        lib_name = lib_b[1].lower() if (lib_b and len(lib_b) > 1) else ""
+        part_name = part_b[1].lower() if (part_b and len(part_b) > 1) else ""
+        if "connector" in lib_name or part_name.startswith(("conn_", "r_", "rpack")):
+            return True
+    return False
+
 def convert(netlist_path, output_path, top_module="top"):
     in_path = Path(netlist_path).expanduser().resolve()
     out_path = Path(output_path).expanduser().resolve()
@@ -72,15 +87,19 @@ def convert(netlist_path, output_path, top_module="top"):
     tree = parse_sexpr(tokenize(in_path.read_text(encoding="utf-8", errors="replace")))
 
     components = {}
+    skipped_count = 0
     comp_sec = find_first(tree, "components")
     for comp in find_all(comp_sec, "comp"):
         ref_b, val_b = find_first(comp, "ref"), find_first(comp, "value")
         if ref_b and len(ref_b) > 1:
             ref = ref_b[1]
+            if should_skip_component(comp, ref):
+                skipped_count += 1
+                continue
             val = val_b[1] if (val_b and len(val_b) > 1) else "UNKNOWN_PART"
             components[ref] = {"mod": sanitize(val), "inst": sanitize(ref), "pins": []}
 
-    top_ports, wires = set(), set()
+    top_ports, candidate_wires, active_nets = set(), set(), set()
     gnd_nets = {"GND", "VSS", "0", "DGND", "AGND"}
     pwr_nets = {"VCC", "VDD", "3V3", "+3V3", "+3.3V", "5V", "+5V"}
 
@@ -102,7 +121,7 @@ def convert(netlist_path, output_path, top_module="top"):
             if upper not in (gnd_nets | pwr_nets) and is_global_net(net, net_name):
                 top_ports.add(vnet)
             else:
-                wires.add(vnet)
+                candidate_wires.add(vnet)
 
         for node in find_all(net, "node"):
             rb = find_first(node, "ref")
@@ -114,8 +133,11 @@ def convert(netlist_path, output_path, top_module="top"):
                     "func": fb[1] if (fb and len(fb) > 1) else "",
                     "net": vnet
                 })
+                if vnet and vnet not in ("1'b0", "1'b1"):
+                    active_nets.add(vnet)
 
-    wires -= top_ports
+    # Keep only wires actually used by remaining components
+    wires = (candidate_wires & active_nets) - top_ports
 
     for data in components.values():
         data["pins"].sort(key=lambda p: (0, int(p["num"])) if p["num"].isdigit() else (1, p["num"]))
@@ -149,7 +171,7 @@ def convert(netlist_path, output_path, top_module="top"):
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Converted '{in_path.name}' -> '{out_path}' ({len(components)} components, {len(sorted_ports)} top ports)")
+    print(f"Converted '{in_path.name}' -> '{out_path}' ({len(components)} components kept, {skipped_count} skipped, {len(sorted_ports)} top ports)")
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Convert KiCad 9 netlist to Verilog.")
