@@ -3,17 +3,11 @@
 
 module ElectronULA_tb ();
    reg GMODE = 1'b0;
-   reg M2 = 1'b1;
+   reg S16MX = 1'b1;
    reg TST = 1'b0;
-   reg _1M = 1'b1;
-
-
 
    always
-     #500 _1M = ~_1M;
-
-   always
-     #1000 M2 = ~M2;
+     #31.25 S16MX = ~S16MX;
 
    initial begin
       $dumpvars();
@@ -24,9 +18,8 @@ module ElectronULA_tb ();
 
    ElectronULA UUT
      (
-      ._1M(_1M),
+      .S16MX(S16MX),
       .GMODE(GMODE),
-      .M2(M2),
       .TST(TST)
       );
 endmodule
