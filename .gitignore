@@ -1,0 +1,8 @@
+*~
+#*
+kicad/ElectronULA/Primitives.bak
+kicad/ElectronULA/ElectronULA-backups/
+kicad/ElectronULA/fp-info-cache
+simulation/a.out
+simulation/dump.vcd
+simulation/ElectronULA.v
