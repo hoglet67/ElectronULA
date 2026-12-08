@@ -1,0 +1,37 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Tue Dec  8 16:14:57 2026
+[*]
+[dumpfile] "/home/dmb/git/hoglet67/ElectronULA/kicad/dump.vcd"
+[dumpfile_mtime] "Tue Dec  8 16:10:54 2026"
+[dumpfile_size] 3979588
+[savefile] "/home/dmb/git/hoglet67/ElectronULA/kicad/signals.gtkw"
+[timestart] 0
+[size] 1854 1121
+[pos] -1 -1
+*-32.699997 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] ElectronULA_tb.
+[treeopen] ElectronULA_tb.UUT.
+[sst_width] 286
+[signals_width] 150
+[sst_expanded] 1
+[sst_vpaned_height] 332
+@29
+ElectronULA_tb.UUT._1M
+@28
+ElectronULA_tb.UUT.Sheet7_VSB
+ElectronULA_tb.UUT.Sheet7_HSB
+ElectronULA_tb.UUT.Sheet7_CSYNCB
+ElectronULA_tb.UUT.Sheet7_RTCB
+ElectronULA_tb.UUT.Sheet7_DISPENDB
+ElectronULA_tb.UUT.Sheet7_BLANKB
+ElectronULA_tb.UUT.Sheet7_BLINEB
+ElectronULA_tb.UUT.Sheet7_VA0
+ElectronULA_tb.UUT.Sheet7_VA1
+ElectronULA_tb.UUT.Sheet7_VA2
+ElectronULA_tb.UUT.Sheet7_VA3
+ElectronULA_tb.UUT.Sheet7_CNTWH
+ElectronULA_tb.UUT.Sheet7_PCPUB
+ElectronULA_tb.UUT.Sheet7_ADDWIB
+[pattern_trace] 1
+[pattern_trace] 0
