@@ -1,6 +1,6 @@
 `timescale 1ns / 10ps
 
-`define DELAY #10
+`define DELAY #5
 
 module DFF (
   output reg Q,

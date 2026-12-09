@@ -2,10 +2,14 @@
 
 
 module ElectronULA_tb ();
+   reg AIX15 = 1'b0;
+   reg IO = 1'b0;
+   reg NMIBX = 1'b1;
+   reg NMICLEAR = 1'b0;
+   reg S16MX = 1'b1;
    reg M0 = 1'b0;
    reg M1 = 1'b0;
    reg M2 = 1'b0;
-   reg S16MX = 1'b1;
    reg TST = 1'b0;
 
    always
@@ -20,6 +24,10 @@ module ElectronULA_tb ();
 
    ElectronULA UUT
      (
+      .AIX15(AIX15),
+      .IO(IO),
+      .NMIBX(NMIBX),
+      .NMICLEAR(NMICLEAR),
       .S16MX(S16MX),
       .M0(M0),
       .M1(M1),
