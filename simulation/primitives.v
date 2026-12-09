@@ -1,6 +1,7 @@
 `timescale 1ns / 10ps
 
-`define DELAY #5
+`define DELAY_GATE #8
+`define DELAY_REG #16
 
 module DFF (
   output reg Q,
@@ -13,8 +14,8 @@ module DFF (
       NQ <= 1'b1;
    end
    always @(negedge C) begin
-      Q  <= `DELAY D;
-      NQ <= `DELAY !D;
+      Q  <= `DELAY_REG D;
+      NQ <= `DELAY_REG !D;
    end
 endmodule
 
@@ -31,11 +32,11 @@ module DFFR (
    end
    always @(negedge C or posedge R) begin
       if (R) begin
-         Q  <= `DELAY 1'b0;
-         NQ <= `DELAY 1'b1;
+         Q  <= `DELAY_REG 1'b0;
+         NQ <= `DELAY_REG 1'b1;
       end else begin
-         Q  <= `DELAY D;
-         NQ <= `DELAY ~D;
+         Q  <= `DELAY_REG D;
+         NQ <= `DELAY_REG ~D;
       end
    end
 endmodule
@@ -50,8 +51,8 @@ module TFF (
       NQ <= 1'b1;
    end
    always @(negedge T) begin
-      Q  <= `DELAY NQ;
-      NQ <= `DELAY Q;
+      Q  <= `DELAY_REG NQ;
+      NQ <= `DELAY_REG Q;
    end
 endmodule
 
@@ -67,11 +68,11 @@ module TFFR (
    end
    always @(negedge T or posedge R) begin
       if (R) begin
-         Q  <= `DELAY 1'b0;
-         NQ <= `DELAY 1'b1;
+         Q  <= `DELAY_REG 1'b0;
+         NQ <= `DELAY_REG 1'b1;
       end else begin
-         Q  <= `DELAY NQ;
-         NQ <= `DELAY Q;
+         Q  <= `DELAY_REG NQ;
+         NQ <= `DELAY_REG Q;
       end
    end
 endmodule
@@ -89,11 +90,11 @@ module TFFRR (
    end
    always @(negedge T or posedge R1 or posedge R2) begin
       if (R1 || R2) begin
-         Q  <= `DELAY 1'b0;
-         NQ <= `DELAY 1'b1;
+         Q  <= `DELAY_REG 1'b0;
+         NQ <= `DELAY_REG 1'b1;
       end else begin
-         Q  <= `DELAY NQ;
-         NQ <= `DELAY Q;
+         Q  <= `DELAY_REG NQ;
+         NQ <= `DELAY_REG Q;
       end
    end
 endmodule
@@ -102,7 +103,7 @@ module INV (
   output O,
   input I
 );
-   assign `DELAY O = ~I;
+   assign `DELAY_GATE O = ~I;
 endmodule
 
 module NOR2 (
@@ -110,7 +111,7 @@ module NOR2 (
   input I1,
   input I2
 );
-   assign `DELAY O = ~(I1 | I2);
+   assign `DELAY_GATE O = ~(I1 | I2);
 endmodule
 
 module NOR3 (
@@ -119,7 +120,7 @@ module NOR3 (
   input I2,
   input I3
 );
-   assign `DELAY O = ~(I1 | I2 | I3);
+   assign `DELAY_GATE O = ~(I1 | I2 | I3);
 endmodule
 
 module NOR4 (
@@ -129,7 +130,7 @@ module NOR4 (
   input I3,
   input I4
 );
-   assign `DELAY O = ~(I1 | I2 | I3 | I4);
+   assign `DELAY_GATE O = ~(I1 | I2 | I3 | I4);
 endmodule
 
 module NOR5 (
@@ -140,7 +141,7 @@ module NOR5 (
   input I4,
   input I5
 );
-   assign `DELAY O = ~(I1 | I2 | I3 | I4 | I5);
+   assign `DELAY_GATE O = ~(I1 | I2 | I3 | I4 | I5);
 endmodule
 
 module NOR6 (
@@ -152,7 +153,7 @@ module NOR6 (
   input I5,
   input I6
 );
-   assign `DELAY O = ~(I1 | I2 | I3 | I4 | I5 | I6);
+   assign `DELAY_GATE O = ~(I1 | I2 | I3 | I4 | I5 | I6);
 endmodule
 
 module NOR7 (
@@ -165,7 +166,7 @@ module NOR7 (
   input I6,
   input I7
 );
-   assign `DELAY O = ~(I1 | I2 | I3 | I4 | I5 | I6 | I7);
+   assign `DELAY_GATE O = ~(I1 | I2 | I3 | I4 | I5 | I6 | I7);
 endmodule
 
 module NOR8 (
@@ -179,5 +180,5 @@ module NOR8 (
   input I7,
   input I8
 );
-   assign `DELAY O = ~(I1 | I2 | I3 | I4 | I5 | I6 | I7 | I7 | I8);
+   assign `DELAY_GATE O = ~(I1 | I2 | I3 | I4 | I5 | I6 | I7 | I7 | I8);
 endmodule
