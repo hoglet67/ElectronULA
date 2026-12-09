@@ -3596,16 +3596,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 161.29) (xy 280.67 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "814a9fd8-fac5-4a01-9935-3133d99d1ccf")
-	)
-	(wire
-		(pts
 			(xy 87.63 44.45) (xy 87.63 25.4)
 		)
 		(stroke
@@ -5076,6 +5066,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 161.29) (xy 280.67 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbc97103-0bec-4b4f-89de-35924c592671")
+	)
+	(wire
+		(pts
 			(xy 196.85 246.38) (xy 209.55 246.38)
 		)
 		(stroke
@@ -5794,6 +5794,16 @@
 		)
 		(uuid "30d71784-f0c5-49a1-a44a-c757e331f312")
 	)
+	(label "LD"
+		(at 274.32 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33e6e85f-ade9-4a85-98c1-a6857d6c3468")
+	)
 	(label "CMASK"
 		(at 287.02 217.17 0)
 		(effects
@@ -6064,6 +6074,16 @@
 		)
 		(uuid "6567f3fc-1a72-42f4-9d00-7d33f7a129ae")
 	)
+	(label "S16BY2B2"
+		(at 234.95 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "657aabac-3d6b-45f0-9e03-9c3fac4ae2a5")
+	)
 	(label "VALADB"
 		(at 307.34 214.63 0)
 		(effects
@@ -6203,6 +6223,16 @@
 			(justify right bottom)
 		)
 		(uuid "859875da-4684-4896-9b3e-35b36ad5b33c")
+	)
+	(label "S16BY4B5"
+		(at 267.97 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8757eb01-012d-4cf9-b179-a5bbccc5a111")
 	)
 	(label "PIXEL3"
 		(at 259.08 91.44 0)
@@ -6535,7 +6565,7 @@
 		(uuid "c4c35ce2-35f2-448d-929d-55aaf36da20b")
 	)
 	(label "S16BY4B3"
-		(at 241.3 161.29 180)
+		(at 245.11 161.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6583,6 +6613,16 @@
 			(justify left bottom)
 		)
 		(uuid "cc7ea23f-85ec-456d-95dc-7eff1777e290")
+	)
+	(label "S16BY8B3"
+		(at 267.97 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce3b585b-92d3-4ae0-a232-b611cc851433")
 	)
 	(label "M2B2"
 		(at 241.3 121.92 180)
@@ -6663,6 +6703,16 @@
 			(justify left bottom)
 		)
 		(uuid "d5f6cbf2-02ac-43f6-96c0-fb54abdeb749")
+	)
+	(label "S16BY8B2"
+		(at 267.97 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8e7c7ee-b082-4824-88d4-ea397c93e92f")
 	)
 	(label "M2B"
 		(at 35.56 271.78 0)
