@@ -4,8 +4,8 @@
 module ElectronULA_tb ();
    reg AIX15 = 1'b0;
    reg IO = 1'b0;
-   reg NMIBX = 1'b1;
-   reg NMICLEAR = 1'b0;
+   reg NMIBX = 1'b0;
+   reg NMICLEAR = 1'b1;
    reg S16MX = 1'b1;
    reg M0 = 1'b0;
    reg M1 = 1'b0;

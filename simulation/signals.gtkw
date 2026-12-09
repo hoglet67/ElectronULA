@@ -1,21 +1,21 @@
 [*]
 [*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
-[*] Wed Dec  9 13:25:29 2026
+[*] Wed Dec  9 16:14:45 2026
 [*]
 [dumpfile] "/home/dmb/git/hoglet67/ElectronULA/simulation/dump.vcd"
-[dumpfile_mtime] "Wed Dec  9 13:23:24 2026"
+[dumpfile_mtime] "Wed Dec  9 15:46:55 2026"
 [dumpfile_size] 212021812
 [savefile] "/home/dmb/git/hoglet67/ElectronULA/simulation/signals.gtkw"
-[timestart] 19994574000
+[timestart] 20043351000
 [size] 1854 1121
 [pos] -1 -1
-*-20.399996 20008682500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+*-20.099997 20008682500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 [treeopen] ElectronULA_tb.
 [treeopen] ElectronULA_tb.UUT.
 [sst_width] 286
 [signals_width] 347
 [sst_expanded] 1
-[sst_vpaned_height] 284
+[sst_vpaned_height] 269
 @28
 ElectronULA_tb.UUT.S16MX
 ElectronULA_tb.UUT.Sheet9_S1MB
@@ -62,5 +62,6 @@ ElectronULA_tb.UUT.Sheet9_S16COLB
 ElectronULA_tb.UUT.Sheet9_RASB
 ElectronULA_tb.UUT.Sheet9_ROWCOLB
 ElectronULA_tb.UUT.Sheet9_CASB
+ElectronULA_tb.UUT.Sheet9_COUT
 [pattern_trace] 1
 [pattern_trace] 0
