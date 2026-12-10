@@ -2256,16 +2256,6 @@
 				(justify left top)
 			)
 		)
-		(pin "ADDWIB" output
-			(at 189.23 109.22 0)
-			(uuid "0c94e8e8-6e28-466e-8eb5-4eeb2da67c01")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "BLANKB" output
 			(at 189.23 116.84 0)
 			(uuid "c50358c2-b9e1-468f-8a0e-216c3705244d")
@@ -2279,16 +2269,6 @@
 		(pin "BLINEB" output
 			(at 189.23 114.3 0)
 			(uuid "e96635ad-60ba-4446-a999-f8feaed0ddfc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CNTWH" output
-			(at 189.23 111.76 0)
-			(uuid "cc3d4c66-d509-4947-9081-4b5a755efc3d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2444,6 +2424,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "ADDINT" output
+			(at 189.23 109.22 0)
+			(uuid "be674df0-009d-4f22-b012-f3553a824224")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CNTINH" output
+			(at 189.23 111.76 0)
+			(uuid "88d61343-912e-49e8-8de2-c9dc23cd4ca8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
