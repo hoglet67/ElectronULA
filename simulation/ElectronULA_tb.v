@@ -11,13 +11,15 @@ module ElectronULA_tb ();
    reg M1 = 1'b0;
    reg M2 = 1'b0;
    reg TST = 1'b0;
+   reg PORBX = 1'b1;
+   reg S16M13X = 1'b0;
 
    always
      #31.25 S16MX = ~S16MX;
 
    initial begin
       $dumpvars();
-      #50000000 ;
+      #70000000 ;
       $finish;
 
    end
@@ -32,6 +34,8 @@ module ElectronULA_tb ();
       .M0(M0),
       .M1(M1),
       .M2(M2),
-      .TST(TST)
+      .TST(TST),
+      .PORBX(PORBX),
+      .S16M13X(S16M13X)
       );
 endmodule
