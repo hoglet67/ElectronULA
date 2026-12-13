@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash -e
 
 python3 kicad_to_verilog.py --top ElectronULA ../kicad/ElectronULA/ElectronULA.net ElectronULA.v
 sed -i "s/inout/input/" ElectronULA.v

@@ -77,6 +77,57 @@ module TFFR (
    end
 endmodule
 
+module TFFRS (
+  output reg Q,
+  output reg NQ,
+  input T,
+  input R,
+  input S
+);
+   initial begin
+      Q  <= 1'b0;
+      NQ <= 1'b1;
+   end
+   always @(negedge T or posedge R or posedge S) begin
+      if (S) begin
+         Q  <= `DELAY_REG 1'b1;
+         NQ <= `DELAY_REG 1'b0;
+      end else if (R) begin
+         Q  <= `DELAY_REG 1'b0;
+         NQ <= `DELAY_REG 1'b1;
+      end else begin
+         Q  <= `DELAY_REG NQ;
+         NQ <= `DELAY_REG Q;
+      end
+   end
+endmodule
+
+module TFFRSS (
+  output reg Q,
+  output reg NQ,
+  input T,
+  input R,
+  input S1,
+  input S2
+);
+   initial begin
+      Q  <= 1'b0;
+      NQ <= 1'b1;
+   end
+   always @(negedge T or posedge R or posedge S1 or posedge S2) begin
+      if (S1 | S2) begin
+         Q  <= `DELAY_REG 1'b1;
+         NQ <= `DELAY_REG 1'b0;
+      end else if (R) begin
+         Q  <= `DELAY_REG 1'b0;
+         NQ <= `DELAY_REG 1'b1;
+      end else begin
+         Q  <= `DELAY_REG NQ;
+         NQ <= `DELAY_REG Q;
+      end
+   end
+endmodule
+
 module TFFRR (
   output reg Q,
   output reg NQ,
