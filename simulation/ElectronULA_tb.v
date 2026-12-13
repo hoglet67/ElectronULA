@@ -2,6 +2,7 @@
 
 
 module ElectronULA_tb ();
+   // Inputs
    reg AIX15 = 1'b0;
    reg IO = 1'b0;
    reg NMIBX = 1'b0;
@@ -13,6 +14,7 @@ module ElectronULA_tb ();
    reg TST = 1'b0;
    reg PORBX = 1'b1;
    reg S16M13X = 1'b0;
+
    reg DIX0 = 1'b0;
    reg DIX1 = 1'b0;
    reg DIX2 = 1'b0;
@@ -23,6 +25,8 @@ module ElectronULA_tb ();
    reg DIX7 = 1'b0;
    reg VDUHB = 1'b1;
    reg VDULB = 1'b1;
+   // Outputs
+   wire [14:0] VA;
 
    always
      #31.25 S16MX = ~S16MX;
@@ -45,6 +49,21 @@ module ElectronULA_tb ();
 
    ElectronULA UUT
      (
+      .VA0(VA[0]),
+      .VA1(VA[1]),
+      .VA2(VA[2]),
+      .VA3(VA[3]),
+      .VA4(VA[4]),
+      .VA5(VA[5]),
+      .VA6(VA[6]),
+      .VA7(VA[7]),
+      .VA8(VA[8]),
+      .VA9(VA[9]),
+      .VA10(VA[10]),
+      .VA11(VA[11]),
+      .VA12(VA[12]),
+      .VA13(VA[13]),
+      .VA14(VA[14]),
       .DIX0(DIX0),
       .DIX1(DIX1),
       .DIX2(DIX2),

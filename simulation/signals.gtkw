@@ -1,43 +1,36 @@
 [*]
 [*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
-[*] Wed Dec  9 16:14:45 2026
+[*] Sun Dec 13 17:05:14 2026
 [*]
 [dumpfile] "/home/dmb/git/hoglet67/ElectronULA/simulation/dump.vcd"
-[dumpfile_mtime] "Wed Dec  9 15:46:55 2026"
-[dumpfile_size] 212021812
+[dumpfile_mtime] "Sun Dec 13 17:03:31 2026"
+[dumpfile_size] 318768923
 [savefile] "/home/dmb/git/hoglet67/ElectronULA/simulation/signals.gtkw"
-[timestart] 20043351000
+[timestart] 22608290000
 [size] 1854 1121
 [pos] -1 -1
-*-20.099997 20008682500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+*-17.999996 22596376500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 [treeopen] ElectronULA_tb.
 [treeopen] ElectronULA_tb.UUT.
 [sst_width] 286
 [signals_width] 347
 [sst_expanded] 1
-[sst_vpaned_height] 269
+[sst_vpaned_height] 242
 @28
 ElectronULA_tb.UUT.S16MX
 ElectronULA_tb.UUT.Sheet9_S1MB
-ElectronULA_tb.UUT.Sheet7_S1M
-ElectronULA_tb.UUT.Sheet7_SM2
 ElectronULA_tb.UUT.Sheet7_VSB
 ElectronULA_tb.UUT.Sheet7_HSB
 ElectronULA_tb.UUT.Sheet7_CSYNCB
 ElectronULA_tb.UUT.Sheet7_RTCB
 ElectronULA_tb.UUT.Sheet7_DISPENDB
 ElectronULA_tb.UUT.Sheet7_BLANKB
-ElectronULA_tb.UUT.Sheet7_BLINEB
-ElectronULA_tb.UUT.Sheet7_VA0
-ElectronULA_tb.UUT.Sheet7_VA1
-ElectronULA_tb.UUT.Sheet7_VA2
+@29
+ElectronULA_tb.UUT.ADDINT
+@22
+ElectronULA_tb.VA[14:0]
+@28
 ElectronULA_tb.UUT.Sheet7_VA3
-ElectronULA_tb.UUT.Sheet7_CNTWH
-ElectronULA_tb.UUT.Sheet7_PCPUB
-ElectronULA_tb.UUT.Sheet7_ADDWIB
-ElectronULA_tb.UUT.Sheet9_BYTERATE
-ElectronULA_tb.UUT.Sheet9_C1
-ElectronULA_tb.UUT.Sheet9_C2
 ElectronULA_tb.UUT.Sheet9_LOAD
 ElectronULA_tb.UUT.Sheet9_M160B
 ElectronULA_tb.UUT.Sheet9_M320B
@@ -48,11 +41,9 @@ ElectronULA_tb.UUT.Sheet9_MS2
 ElectronULA_tb.UUT.Sheet9_MS3
 ElectronULA_tb.UUT.Sheet9_MS5
 ElectronULA_tb.UUT.Sheet9_MS6
-@29
 ElectronULA_tb.UUT.Sheet9_M160B
 ElectronULA_tb.UUT.Sheet9_M320B
 ElectronULA_tb.UUT.Sheet9_M640B
-@28
 ElectronULA_tb.UUT.Sheet9_PIXEL1
 ElectronULA_tb.UUT.Sheet9_PIXEL2
 ElectronULA_tb.UUT.Sheet9_PIXEL3
