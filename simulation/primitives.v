@@ -3,6 +3,24 @@
 `define DELAY_GATE #8
 `define DELAY_REG #16
 
+module DLATCH (
+  output reg Q,
+  output reg NQ,
+  input C,
+  input D
+);
+   initial begin
+      Q  <= 1'b0;
+      NQ <= 1'b1;
+   end
+   always @(C or D) begin
+      if (!C) begin
+         Q  <= `DELAY_REG D;
+         NQ <= `DELAY_REG !D;
+      end
+   end
+endmodule
+
 module DFF (
   output reg Q,
   output reg NQ,
