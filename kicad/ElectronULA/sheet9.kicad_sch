@@ -6884,7 +6884,7 @@
 		)
 		(uuid "da4899bd-53d7-4a49-ab14-c303c35d7879")
 	)
-	(label "A15STB"
+	(label "A15B"
 		(at 199.39 246.38 0)
 		(effects
 			(font
@@ -7332,7 +7332,7 @@
 		)
 		(uuid "c3d48a72-6fe5-4a12-95e7-d335bc7feda5")
 	)
-	(hierarchical_label "A15STB"
+	(hierarchical_label "A15B"
 		(shape output)
 		(at 196.85 273.05 270)
 		(effects

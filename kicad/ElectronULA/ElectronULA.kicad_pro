@@ -413,7 +413,7 @@
       "extra_units": "error",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
-      "four_way_junction": "warning",
+      "four_way_junction": "ignore",
       "global_label_dangling": "warning",
       "hier_label_mismatch": "error",
       "label_dangling": "error",
@@ -625,6 +625,10 @@
     [
       "98dd0984-7423-4f2c-be8c-8025c7960c6a",
       "Sheet9"
+    ],
+    [
+      "aa6bb0b8-2dca-426f-b3b8-1cac9827aa05",
+      "Sheet13"
     ]
   ],
   "text_variables": {}
