@@ -3466,6 +3466,33 @@
 		(at 317.5 95.25)
 		(uuid "f6c5f705-8651-49d4-a155-2b8c537664d9")
 	)
+	(bus_entry
+		(at 229.87 33.02)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ecd79f2-c19e-48b5-98d3-ddc63cf88831")
+	)
+	(bus_entry
+		(at 210.82 33.02)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fb50c65-ac4e-40eb-a8cf-325043c6a177")
+	)
+	(bus_entry
+		(at 248.92 33.02)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a64fc24a-1505-41e9-b8cb-d8993d57bd2e")
+	)
 	(wire
 		(pts
 			(xy 356.87 107.95) (xy 332.74 107.95)
@@ -5626,6 +5653,16 @@
 		)
 		(uuid "91d3eae7-24bc-41f9-8ca6-8b42b899002a")
 	)
+	(bus
+		(pts
+			(xy 213.36 30.48) (xy 232.41 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92cb1591-2677-42f3-a89d-517c2f0df678")
+	)
 	(wire
 		(pts
 			(xy 241.3 158.75) (xy 241.3 173.99)
@@ -6566,6 +6603,16 @@
 		)
 		(uuid "cc53d684-14e7-43fd-9438-830fe8f35a7f")
 	)
+	(bus
+		(pts
+			(xy 232.41 30.48) (xy 251.46 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cceb7697-6268-4891-990f-aa71519137ea")
+	)
 	(wire
 		(pts
 			(xy 300.99 106.68) (xy 303.53 106.68)
@@ -7205,6 +7252,16 @@
 			(type default)
 		)
 		(uuid "fa29d215-590d-4da9-bfc2-121e6e06056b")
+	)
+	(bus
+		(pts
+			(xy 251.46 30.48) (xy 259.08 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac97047-7743-4d19-bb58-0f47390bf30d")
 	)
 	(wire
 		(pts
@@ -8588,17 +8645,6 @@
 		)
 		(uuid "6b347448-3c67-460c-80dd-50cd5e9b6493")
 	)
-	(hierarchical_label "VA0"
-		(shape output)
-		(at 210.82 33.02 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84ac0796-b824-44bb-94b2-ce2ae2a0b6c3")
-	)
 	(hierarchical_label "CNTINH"
 		(shape output)
 		(at 381 78.74 0)
@@ -8632,9 +8678,9 @@
 		)
 		(uuid "c5f9eac0-4030-4409-b4d8-ae7a73d12c98")
 	)
-	(hierarchical_label "VA2"
+	(hierarchical_label "VA[2..0]"
 		(shape output)
-		(at 248.92 33.02 90)
+		(at 259.08 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8642,17 +8688,6 @@
 			(justify left)
 		)
 		(uuid "ef69544c-0777-4a11-96e7-6e7ca171298f")
-	)
-	(hierarchical_label "VA1"
-		(shape output)
-		(at 229.87 33.02 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f312ec33-fa53-4525-a33e-3aaa15d6410d")
 	)
 	(hierarchical_label "TST"
 		(shape input)

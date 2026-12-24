@@ -2212,7 +2212,7 @@
 	)
 	(no_connect
 		(at 44.45 142.24)
-		(uuid "b1f2e063-8970-4b77-a77d-041e6c97a251")
+		(uuid "d2791c93-2b15-48f3-9164-d1d40cc70677")
 	)
 	(no_connect
 		(at 44.45 157.48)
@@ -2264,6 +2264,15 @@
 		(uuid "2a3b6c31-50df-4b1e-95ec-0272cce419e5")
 	)
 	(bus_entry
+		(at 31.75 139.7)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bd2266e-d04f-4f2d-bc11-e6328859a5ce")
+	)
+	(bus_entry
 		(at 31.75 160.02)
 		(size 2.54 2.54)
 		(stroke
@@ -2271,15 +2280,6 @@
 			(type default)
 		)
 		(uuid "3ec5c623-5d7a-411c-b270-454ff4112228")
-	)
-	(bus_entry
-		(at 31.75 139.7)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51423864-1efd-492d-96ba-38081f1c0eca")
 	)
 	(bus_entry
 		(at 31.75 129.54)
@@ -2665,7 +2665,7 @@
 	)
 	(bus
 		(pts
-			(xy 31.75 139.7) (xy 31.75 144.78)
+			(xy 31.75 134.62) (xy 31.75 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3395,16 +3395,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 142.24) (xy 44.45 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6aaf5961-e21f-407e-8a33-e58b7639be6a")
-	)
-	(wire
-		(pts
 			(xy 375.92 219.71) (xy 375.92 237.49)
 		)
 		(stroke
@@ -3682,6 +3672,16 @@
 			(type default)
 		)
 		(uuid "82e39acf-03bd-4a54-95ff-84f653b5fb26")
+	)
+	(bus
+		(pts
+			(xy 31.75 139.7) (xy 31.75 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83e83c19-4c32-4c9e-918c-284026f484cf")
 	)
 	(wire
 		(pts
@@ -4002,6 +4002,16 @@
 			(type default)
 		)
 		(uuid "9c79e001-8bf5-4287-9070-6b8f919d5f6d")
+	)
+	(wire
+		(pts
+			(xy 34.29 142.24) (xy 44.45 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c96c195-1dfd-4b22-8ee8-5a53a6883efb")
 	)
 	(wire
 		(pts
@@ -4643,16 +4653,6 @@
 		)
 		(uuid "d65f65ca-a370-4664-8a14-5014bc643cfe")
 	)
-	(bus
-		(pts
-			(xy 31.75 134.62) (xy 31.75 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7970d69-ae1e-4261-9e4f-7402bfae0dc1")
-	)
 	(wire
 		(pts
 			(xy 160.02 78.74) (xy 160.02 48.26)
@@ -5253,16 +5253,6 @@
 		)
 		(uuid "21d3a41e-cfa0-471e-9dcd-b7fe3c5d58e4")
 	)
-	(label "AIX7"
-		(at 36.83 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "26db6423-6ecb-4e03-b734-2191bdaa7975")
-	)
 	(label "ISTAT"
 		(at 378.46 186.69 180)
 		(effects
@@ -5452,6 +5442,16 @@
 			(justify right bottom)
 		)
 		(uuid "5628e56c-a0f4-436e-a271-57960be6eef5")
+	)
+	(label "AIX7"
+		(at 36.83 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6031f22b-9c17-4c35-95ad-a50caae7ea52")
 	)
 	(label "A0B5"
 		(at 281.94 224.79 0)
