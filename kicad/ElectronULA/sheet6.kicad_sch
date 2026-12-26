@@ -7,7 +7,7 @@
 	(title_block
 		(title "Electron ULA")
 		(date "12/10/82")
-		(comment 1 "Palette Channel")
+		(comment 1 "Palette 4x4 Dual Port RAM ")
 		(comment 2 "Sheet 6")
 	)
 	(lib_symbols

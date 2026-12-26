@@ -7,6 +7,8 @@
 	(title_block
 		(title "Electron ULA")
 		(date "12/10/82")
+		(comment 1 "Video Address Generator")
+		(comment 2 "Sheet 2")
 	)
 	(lib_symbols
 		(symbol "Primitives:DLATCH"

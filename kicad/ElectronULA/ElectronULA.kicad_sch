@@ -12951,7 +12951,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "11f1dc7c-bf56-41c1-b1a9-e615a076c49b")
-		(property "Sheetname" "Sheet7"
+		(property "Sheetname" "Video Timing"
 			(at 270.51 20.8784 0)
 			(effects
 				(font
@@ -13163,7 +13163,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "529111fe-086b-4b23-adae-608204ee29b6")
-		(property "Sheetname" "Sheet2"
+		(property "Sheetname" "Video Address Generator"
 			(at 270.51 142.494 0)
 			(effects
 				(font
@@ -13316,7 +13316,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "9140980c-faf7-4b18-98bb-e4d0c59512c5")
-		(property "Sheetname" "Sheet5"
+		(property "Sheetname" "Palette - Common"
 			(at 278.13 175.8184 0)
 			(effects
 				(font
@@ -13538,7 +13538,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "98dd0984-7423-4f2c-be8c-8025c7960c6a")
-		(property "Sheetname" "Sheet9"
+		(property "Sheetname" "Master Timing and Control"
 			(at 165.1 24.6884 0)
 			(effects
 				(font
@@ -13939,7 +13939,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "aa6bb0b8-2dca-426f-b3b8-1cac9827aa05")
-		(property "Sheetname" "Sheet13"
+		(property "Sheetname" "Processor Address Interface"
 			(at 82.55 123.7484 0)
 			(effects
 				(font
@@ -14242,7 +14242,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "abe14061-f2cf-48a4-8ec7-98140e758f57")
-		(property "Sheetname" "Sheet12"
+		(property "Sheetname" "Processor Data Interface"
 			(at 165.1 138.9884 0)
 			(effects
 				(font

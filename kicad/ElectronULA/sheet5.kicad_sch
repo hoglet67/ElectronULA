@@ -7,6 +7,8 @@
 	(title_block
 		(title "Electron ULA")
 		(date "12/10/82")
+		(comment 1 "Palette")
+		(comment 2 "Sheet 5")
 	)
 	(lib_symbols
 		(symbol "Primitives:DDFF"
@@ -9624,7 +9626,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "390b1faf-3b16-4972-9794-9e4b5b4ffab1")
-		(property "Sheetname" "Sheet8"
+		(property "Sheetname" "Palette - Blue"
 			(at 326.39 202.4884 0)
 			(effects
 				(font
@@ -9845,7 +9847,7 @@
 		(instances
 			(project "ElectronULA"
 				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/9140980c-faf7-4b18-98bb-e4d0c59512c5"
-					(page "6")
+					(page "6c")
 				)
 			)
 		)
@@ -9866,7 +9868,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "554f1107-3212-4064-be68-6eb26eb0cbe0")
-		(property "Sheetname" "Sheet6"
+		(property "Sheetname" "Palette - Red"
 			(at 123.19 202.4884 0)
 			(effects
 				(font
@@ -10087,7 +10089,7 @@
 		(instances
 			(project "ElectronULA"
 				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/9140980c-faf7-4b18-98bb-e4d0c59512c5"
-					(page "3")
+					(page "6a")
 				)
 			)
 		)
@@ -10108,7 +10110,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "ef3b6dff-3b05-4252-bc5a-808d605bee1d")
-		(property "Sheetname" "Sheet7"
+		(property "Sheetname" "Palette - Green"
 			(at 224.79 202.4884 0)
 			(effects
 				(font
@@ -10329,7 +10331,7 @@
 		(instances
 			(project "ElectronULA"
 				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/9140980c-faf7-4b18-98bb-e4d0c59512c5"
-					(page "4")
+					(page "6b")
 				)
 			)
 		)
