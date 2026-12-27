@@ -6141,6 +6141,16 @@
 		)
 		(uuid "4965787c-2daf-4049-8730-28e35d721fec")
 	)
+	(label "ROWCOLB"
+		(at 298.45 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4af83b83-90fa-4cd8-b552-090d4f3ac0cf")
+	)
 	(label "PIXELRATE"
 		(at 281.94 88.9 0)
 		(effects
@@ -7040,6 +7050,16 @@
 			(justify left bottom)
 		)
 		(uuid "f0a40509-2a1d-4b01-b30c-467b2f32bbe3")
+	)
+	(label "PAGERST"
+		(at 158.75 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f22acaa9-5fea-46a0-bba4-fb3a3ab015f0")
 	)
 	(label "NMIBX"
 		(at 138.43 259.08 180)
