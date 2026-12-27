@@ -616,39 +616,39 @@
     ],
     [
       "529111fe-086b-4b23-adae-608204ee29b6",
-      "Video Address Generator"
+      "VideoAddress"
     ],
     [
       "9140980c-faf7-4b18-98bb-e4d0c59512c5",
-      "Palette - Common"
+      "Palette"
     ],
     [
       "11f1dc7c-bf56-41c1-b1a9-e615a076c49b",
-      "Video Timing"
+      "VideoTiming"
     ],
     [
       "98dd0984-7423-4f2c-be8c-8025c7960c6a",
-      "Master Timing and Control"
+      "MasterTiming"
     ],
     [
       "abe14061-f2cf-48a4-8ec7-98140e758f57",
-      "Processor Data Interface"
+      "ProcessorData"
     ],
     [
       "aa6bb0b8-2dca-426f-b3b8-1cac9827aa05",
-      "Processor Address Interface"
+      "ProcessorAddress"
     ],
     [
       "554f1107-3212-4064-be68-6eb26eb0cbe0",
-      "Palette - Red"
+      "Red"
     ],
     [
       "ef3b6dff-3b05-4252-bc5a-808d605bee1d",
-      "Palette - Green"
+      "Green"
     ],
     [
       "390b1faf-3b16-4972-9794-9e4b5b4ffab1",
-      "Palette - Blue"
+      "Blue"
     ]
   ],
   "text_variables": {}

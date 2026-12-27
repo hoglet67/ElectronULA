@@ -9626,7 +9626,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "390b1faf-3b16-4972-9794-9e4b5b4ffab1")
-		(property "Sheetname" "Palette - Blue"
+		(property "Sheetname" "Blue"
 			(at 326.39 202.4884 0)
 			(effects
 				(font
@@ -9868,7 +9868,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "554f1107-3212-4064-be68-6eb26eb0cbe0")
-		(property "Sheetname" "Palette - Red"
+		(property "Sheetname" "Red"
 			(at 123.19 202.4884 0)
 			(effects
 				(font
@@ -10110,7 +10110,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "ef3b6dff-3b05-4252-bc5a-808d605bee1d")
-		(property "Sheetname" "Palette - Green"
+		(property "Sheetname" "Green"
 			(at 224.79 202.4884 0)
 			(effects
 				(font
