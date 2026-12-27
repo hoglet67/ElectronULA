@@ -3073,10 +3073,6 @@
 		(at 187.96 54.61)
 		(uuid "e94694b2-7603-4149-a997-a93ca192f5f9")
 	)
-	(no_connect
-		(at 187.96 46.99)
-		(uuid "f6da777e-d4b6-4208-a374-5d7d7c59c701")
-	)
 	(bus_entry
 		(at 388.62 201.93)
 		(size 2.54 -2.54)
@@ -4677,6 +4673,16 @@
 			(type default)
 		)
 		(uuid "3895c28e-3ae3-4573-9468-3574657968bd")
+	)
+	(wire
+		(pts
+			(xy 200.66 46.99) (xy 200.66 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "389d3eab-6859-4b6b-b3ff-b0a6edbb367c")
 	)
 	(wire
 		(pts
@@ -7480,6 +7486,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 46.99) (xy 200.66 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6325e59-d1e8-4fa6-8140-f093d0e63742")
+	)
+	(wire
+		(pts
 			(xy 381 151.13) (xy 381 157.48)
 		)
 		(stroke
@@ -7807,6 +7823,16 @@
 			(type default)
 		)
 		(uuid "f9d4c838-3303-4bb9-8210-ed8d25c34b56")
+	)
+	(wire
+		(pts
+			(xy 200.66 25.4) (xy 215.9 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa502519-af69-493b-996c-472a3d23bf24")
 	)
 	(bus
 		(pts
@@ -9488,6 +9514,16 @@
 		)
 		(uuid "f303b702-298d-495b-9d0f-c0727f6a6bd7")
 	)
+	(label "COUT"
+		(at 190.5 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f307186f-4797-48d7-b3c8-f59a076cc87b")
+	)
 	(label "AIX0"
 		(at 68.58 201.93 180)
 		(effects
@@ -10238,6 +10274,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COUT"
+		(shape output)
+		(at 215.9 25.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff4a0e53-de21-4d91-93f2-6a7ceb22564a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.7838 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)

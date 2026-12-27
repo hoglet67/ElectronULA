@@ -1788,6 +1788,28 @@
 		)
 		(uuid "f5006519-3170-4019-8410-7070a80359fb")
 	)
+	(text_box "DMB Fix: The order of HC..HF was wrong on original schematic"
+		(exclude_from_sim no)
+		(at 180.34 166.37 0)
+		(size 44.45 6.35)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(color 255 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "da05e6c9-120e-4dfd-ab81-cf93069fc5fc")
+	)
 	(junction
 		(at 246.38 208.28)
 		(diameter 0)
@@ -5021,7 +5043,7 @@
 		)
 		(uuid "053d34a4-86cc-4862-a045-1248ccdfa688")
 	)
-	(label "HC"
+	(label "HE"
 		(at 165.1 185.42 180)
 		(effects
 			(font
@@ -5091,7 +5113,7 @@
 		)
 		(uuid "1b6719f1-10de-436a-adc6-c36c73e587a9")
 	)
-	(label "HF"
+	(label "HD"
 		(at 215.9 185.42 180)
 		(effects
 			(font
@@ -5201,7 +5223,7 @@
 		)
 		(uuid "3913b32d-b211-4052-b179-68271870e17e")
 	)
-	(label "HD"
+	(label "HF"
 		(at 190.5 185.42 180)
 		(effects
 			(font
@@ -5541,7 +5563,7 @@
 		)
 		(uuid "a461ba96-d7a4-4752-b2ad-a64012259513")
 	)
-	(label "HE"
+	(label "HC"
 		(at 241.3 185.42 180)
 		(effects
 			(font
@@ -5801,7 +5823,7 @@
 		)
 		(uuid "fc204a2b-a190-4a54-b652-cbb523aaf253")
 	)
-	(hierarchical_label "HF"
+	(hierarchical_label "HD"
 		(shape output)
 		(at 215.9 181.61 90)
 		(effects
@@ -5812,7 +5834,7 @@
 		)
 		(uuid "0abe0754-fb8b-4a41-bc00-d64d448cdc4b")
 	)
-	(hierarchical_label "HD"
+	(hierarchical_label "HF"
 		(shape output)
 		(at 190.5 181.61 90)
 		(effects
@@ -5823,7 +5845,7 @@
 		)
 		(uuid "0c12480c-bd0b-4dee-b6ea-057c12223cc1")
 	)
-	(hierarchical_label "HE"
+	(hierarchical_label "HC"
 		(shape output)
 		(at 241.3 181.61 90)
 		(effects
@@ -5878,7 +5900,7 @@
 		)
 		(uuid "54cb1baf-b286-4fe6-8458-0ef16d294275")
 	)
-	(hierarchical_label "HC"
+	(hierarchical_label "HE"
 		(shape output)
 		(at 165.1 181.61 90)
 		(effects
