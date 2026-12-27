@@ -5144,23 +5144,13 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 120.65) (xy 325.12 120.65)
+			(xy 295.91 120.65) (xy 336.55 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ac632954-03a6-4c87-ad3a-8a80a8e23ed5")
-	)
-	(wire
-		(pts
-			(xy 335.28 120.65) (xy 336.55 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acea0f20-f66a-4ebf-888d-72b254b08a25")
 	)
 	(wire
 		(pts
@@ -12688,85 +12678,6 @@
 				)
 				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/9140980c-faf7-4b18-98bb-e4d0c59512c5/ef3b6dff-3b05-4252-bc5a-808d605bee1d"
 					(reference "U467")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Primitives:INV")
-		(at 332.74 120.65 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b65c49ca-a755-4674-b1b8-0b7c0f5937d7")
-		(property "Reference" "U548"
-			(at 327.66 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "INV"
-			(at 332.74 117.856 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 332.74 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 332.74 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "1A1"
-			(at 329.946 120.65 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ecd54342-0f21-4cf6-8b12-fe2ecef4d9bc")
-		)
-		(pin "2"
-			(uuid "81ea0db0-e706-4ce3-8d28-330f4d396cbd")
-		)
-		(instances
-			(project "ElectronULA"
-				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/9140980c-faf7-4b18-98bb-e4d0c59512c5/390b1faf-3b16-4972-9794-9e4b5b4ffab1"
-					(reference "U687")
-					(unit 1)
-				)
-				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/9140980c-faf7-4b18-98bb-e4d0c59512c5/554f1107-3212-4064-be68-6eb26eb0cbe0"
-					(reference "U548")
-					(unit 1)
-				)
-				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/9140980c-faf7-4b18-98bb-e4d0c59512c5/ef3b6dff-3b05-4252-bc5a-808d605bee1d"
-					(reference "U595")
 					(unit 1)
 				)
 			)
