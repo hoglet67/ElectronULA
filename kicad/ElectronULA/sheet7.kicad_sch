@@ -7413,7 +7413,7 @@
 		)
 		(uuid "15d5f6db-1a11-41a4-9c3b-f060793057b1")
 	)
-	(label "VA3"
+	(label "VA3X"
 		(at 264.16 43.18 0)
 		(effects
 			(font
@@ -8273,7 +8273,7 @@
 		)
 		(uuid "dc9e274d-c180-4edd-bc20-f5cc34d4a441")
 	)
-	(label "VA3"
+	(label "VA3X"
 		(at 340.36 99.06 180)
 		(effects
 			(font
@@ -8656,6 +8656,17 @@
 		)
 		(uuid "91b0b9b6-031c-4d55-a49a-be8b6889e6bf")
 	)
+	(hierarchical_label "VA[14..0]"
+		(shape output)
+		(at 259.08 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a337f2eb-ebc0-4e26-9d7d-b74f41b36d55")
+	)
 	(hierarchical_label "VSB"
 		(shape output)
 		(at 378.46 200.66 0)
@@ -8677,17 +8688,6 @@
 			(justify right)
 		)
 		(uuid "c5f9eac0-4030-4409-b4d8-ae7a73d12c98")
-	)
-	(hierarchical_label "VA[2..0]"
-		(shape output)
-		(at 259.08 30.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ef69544c-0777-4a11-96e7-6e7ca171298f")
 	)
 	(hierarchical_label "TST"
 		(shape input)

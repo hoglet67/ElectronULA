@@ -10097,7 +10097,7 @@
 		)
 		(uuid "8bbc4d32-6f4b-4a35-9aa8-7dc923b2e628")
 	)
-	(hierarchical_label "VA[14..3]"
+	(hierarchical_label "VA[14..0]"
 		(shape output)
 		(at 38.1 259.08 180)
 		(effects
