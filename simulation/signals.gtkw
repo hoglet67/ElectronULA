@@ -1,58 +1,75 @@
 [*]
 [*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
-[*] Sun Dec 13 17:05:14 2026
+[*] Sun Dec 27 16:20:11 2026
 [*]
 [dumpfile] "/home/dmb/git/hoglet67/ElectronULA/simulation/dump.vcd"
-[dumpfile_mtime] "Sun Dec 13 17:03:31 2026"
-[dumpfile_size] 318768923
+[dumpfile_mtime] "Sun Dec 27 16:16:57 2026"
+[dumpfile_size] 441589528
 [savefile] "/home/dmb/git/hoglet67/ElectronULA/simulation/signals.gtkw"
-[timestart] 22608290000
+[timestart] 21322000000
 [size] 1854 1121
 [pos] -1 -1
-*-17.999996 22596376500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+*-28.799995 23041940000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 [treeopen] ElectronULA_tb.
-[treeopen] ElectronULA_tb.UUT.
 [sst_width] 286
 [signals_width] 347
 [sst_expanded] 1
-[sst_vpaned_height] 242
+[sst_vpaned_height] 207
 @28
 ElectronULA_tb.UUT.S16MX
-ElectronULA_tb.UUT.Sheet9_S1MB
-ElectronULA_tb.UUT.Sheet7_VSB
-ElectronULA_tb.UUT.Sheet7_HSB
-ElectronULA_tb.UUT.Sheet7_CSYNCB
-ElectronULA_tb.UUT.Sheet7_RTCB
-ElectronULA_tb.UUT.Sheet7_DISPENDB
-ElectronULA_tb.UUT.Sheet7_BLANKB
-@29
+ElectronULA_tb.UUT.MasterTiming_S1MB
 ElectronULA_tb.UUT.ADDINT
+ElectronULA_tb.UUT.CSYNCB
 @22
 ElectronULA_tb.VA[14:0]
 @28
-ElectronULA_tb.UUT.Sheet7_VA3
-ElectronULA_tb.UUT.Sheet9_LOAD
-ElectronULA_tb.UUT.Sheet9_M160B
-ElectronULA_tb.UUT.Sheet9_M320B
-ElectronULA_tb.UUT.Sheet9_M640B
-ElectronULA_tb.UUT.Sheet9_MS0
-ElectronULA_tb.UUT.Sheet9_MS1
-ElectronULA_tb.UUT.Sheet9_MS2
-ElectronULA_tb.UUT.Sheet9_MS3
-ElectronULA_tb.UUT.Sheet9_MS5
-ElectronULA_tb.UUT.Sheet9_MS6
-ElectronULA_tb.UUT.Sheet9_M160B
-ElectronULA_tb.UUT.Sheet9_M320B
-ElectronULA_tb.UUT.Sheet9_M640B
-ElectronULA_tb.UUT.Sheet9_PIXEL1
-ElectronULA_tb.UUT.Sheet9_PIXEL2
-ElectronULA_tb.UUT.Sheet9_PIXEL3
-ElectronULA_tb.UUT.Sheet9_PIXELRATE
-ElectronULA_tb.UUT.Sheet9_S4COLB
-ElectronULA_tb.UUT.Sheet9_S16COLB
-ElectronULA_tb.UUT.Sheet9_RASB
-ElectronULA_tb.UUT.Sheet9_ROWCOLB
-ElectronULA_tb.UUT.Sheet9_CASB
-ElectronULA_tb.UUT.Sheet9_COUT
+ElectronULA_tb.UUT.MasterTiming_M160B
+ElectronULA_tb.UUT.MasterTiming_M320B
+ElectronULA_tb.UUT.MasterTiming_M640B
+ElectronULA_tb.UUT.MasterTiming_MS0
+ElectronULA_tb.UUT.MasterTiming_MS1
+ElectronULA_tb.UUT.MasterTiming_MS2
+ElectronULA_tb.UUT.MasterTiming_MS3
+ElectronULA_tb.UUT.MasterTiming_MS5
+ElectronULA_tb.UUT.MasterTiming_MS6
+ElectronULA_tb.UUT.MasterTiming_M160B
+ElectronULA_tb.UUT.MasterTiming_M320B
+ElectronULA_tb.UUT.MasterTiming_M640B
+ElectronULA_tb.UUT.MasterTiming_PIXEL1
+ElectronULA_tb.UUT.MasterTiming_PIXEL2
+ElectronULA_tb.UUT.MasterTiming_PIXEL3
+ElectronULA_tb.UUT.MasterTiming_COUT
+ElectronULA_tb.S16MX
+ElectronULA_tb.S16M13X
+@22
+ElectronULA_tb.AIX[15:0]
+ElectronULA_tb.DIX[7:0]
+@28
+ElectronULA_tb.RWB
+ElectronULA_tb.IRQB
+ElectronULA_tb.NMIBX
+ElectronULA_tb.PORBX
+@22
+ElectronULA_tb.KB[3:0]
+ElectronULA_tb.IRAM[3:0]
+@28
+ElectronULA_tb.POEB
+@29
+ElectronULA_tb.ROM0B
+@28
+ElectronULA_tb.CAPSLOCK
+@22
+ElectronULA_tb.RA[7:0]
+@28
+ElectronULA_tb.RASB
+ElectronULA_tb.CASB
+ElectronULA_tb.RWEB
+@22
+ElectronULA_tb.ORAM[3:0]
+ElectronULA_tb.VA[14:0]
+@28
+ElectronULA_tb.RED
+ElectronULA_tb.GREEN
+ElectronULA_tb.BLUE
 [pattern_trace] 1
 [pattern_trace] 0

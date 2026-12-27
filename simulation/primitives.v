@@ -37,6 +37,24 @@ module DFF (
    end
 endmodule
 
+module DDFF (
+  output reg Q,
+  output reg NQ,
+  input C,
+  input D1,
+  input D2
+);
+   wire D = D1 | D2;
+   initial begin
+      Q  <= 1'b0;
+      NQ <= 1'b1;
+   end
+   always @(negedge C) begin
+      Q  <= `DELAY_REG D;
+      NQ <= `DELAY_REG !D;
+   end
+endmodule
+
 module DFFR (
   output reg Q,
   output reg NQ,
