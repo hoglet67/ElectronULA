@@ -5143,7 +5143,7 @@
 		(uuid "ffb6825b-2eb3-47de-a74f-0c21d9fc1270")
 	)
 	(label "DIX2"
-		(at 270.51 241.3 0)
+		(at 270.51 236.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5193,7 +5193,7 @@
 		(uuid "0e4346cd-7a5e-4244-9c09-60add7ef0385")
 	)
 	(label "HA"
-		(at 325.12 250.19 180)
+		(at 325.12 242.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5223,7 +5223,7 @@
 		(uuid "1c9bb37a-af9c-43d1-b166-b57b754c4f4f")
 	)
 	(label "HE"
-		(at 223.52 247.65 180)
+		(at 223.52 245.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5313,7 +5313,7 @@
 		(uuid "26182ee4-c4c2-45f5-90e0-200d6ee1c063")
 	)
 	(label "HC"
-		(at 223.52 252.73 180)
+		(at 223.52 250.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5323,7 +5323,7 @@
 		(uuid "26418758-55dd-4ddc-85fc-e575d1b30150")
 	)
 	(label "HF"
-		(at 121.92 247.65 180)
+		(at 121.92 245.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5362,16 +5362,6 @@
 		)
 		(uuid "2dca664f-3508-4b27-82f8-78129beabe35")
 	)
-	(label "HB"
-		(at 121.92 250.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2fa1683c-47c8-4fbb-8af1-33d85690a3ea")
-	)
 	(label "BITREAD2"
 		(at 232.41 146.05 0)
 		(effects
@@ -5383,7 +5373,7 @@
 		(uuid "35193818-d261-4961-9358-e5b8118d4042")
 	)
 	(label "HF"
-		(at 121.92 237.49 180)
+		(at 121.92 247.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5403,7 +5393,7 @@
 		(uuid "38d684ff-1b9e-440b-b7cc-ae711d656370")
 	)
 	(label "HA"
-		(at 223.52 250.19 180)
+		(at 223.52 240.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5423,7 +5413,7 @@
 		(uuid "3c6ddf16-1acf-4c7c-9349-40a6a1c553a1")
 	)
 	(label "DIX5"
-		(at 270.51 233.68 0)
+		(at 270.51 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5443,7 +5433,7 @@
 		(uuid "41590b6b-7c02-4258-b312-e00b713ff59e")
 	)
 	(label "HF"
-		(at 223.52 237.49 180)
+		(at 223.52 247.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5453,7 +5443,7 @@
 		(uuid "44291512-3a9d-4ad6-95d3-30e861f9698d")
 	)
 	(label "DIX4"
-		(at 270.51 236.22 0)
+		(at 270.51 241.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5543,7 +5533,7 @@
 		(uuid "53cdb3a0-9ad8-4e89-8819-18bac32ba04a")
 	)
 	(label "HE"
-		(at 325.12 237.49 180)
+		(at 325.12 245.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5553,7 +5543,7 @@
 		(uuid "551b8838-c99a-450e-92b4-6465562e6e40")
 	)
 	(label "DIX3"
-		(at 270.51 238.76 0)
+		(at 270.51 233.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5573,7 +5563,7 @@
 		(uuid "55be1eab-a852-4a5a-91c3-132bd0f281af")
 	)
 	(label "HD"
-		(at 223.52 242.57 180)
+		(at 223.52 252.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5631,6 +5621,16 @@
 			(justify right bottom)
 		)
 		(uuid "5fe1b111-730d-4789-adcf-81141fd15927")
+	)
+	(label "H9"
+		(at 121.92 237.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "611afd1d-8344-463d-8d20-a607aed886bd")
 	)
 	(label "POS5G"
 		(at 284.48 128.27 0)
@@ -5832,16 +5832,6 @@
 		)
 		(uuid "9a0e6123-318a-406b-84c0-f66882a2cdff")
 	)
-	(label "H9"
-		(at 121.92 245.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9d823e9b-5fee-4334-90fb-17d05d4b5540")
-	)
 	(label "H8"
 		(at 325.12 234.95 180)
 		(effects
@@ -5993,7 +5983,7 @@
 		(uuid "c45471aa-3837-49f6-8bcf-d27c1ab89cf9")
 	)
 	(label "H9"
-		(at 223.52 234.95 180)
+		(at 223.52 237.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6063,7 +6053,7 @@
 		(uuid "cd77f057-6973-4ac6-a64e-cf0d850ad632")
 	)
 	(label "H8"
-		(at 325.12 245.11 180)
+		(at 325.12 237.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6122,6 +6112,16 @@
 		)
 		(uuid "cf7eb3e6-eafc-4a5d-a347-f7b7c8d91e49")
 	)
+	(label "HB"
+		(at 121.92 242.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0ffc25a-3a21-473a-9bf3-dc39c4691590")
+	)
 	(label "RD1"
 		(at 132.08 26.67 0)
 		(effects
@@ -6163,7 +6163,7 @@
 		(uuid "dcfdb904-cefd-468d-b7ff-91e08deca60a")
 	)
 	(label "HD"
-		(at 121.92 242.57 180)
+		(at 121.92 250.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6233,7 +6233,7 @@
 		(uuid "f0f0264f-4c03-43ed-b8f0-1851f85afe4a")
 	)
 	(label "HC"
-		(at 325.12 242.57 180)
+		(at 325.12 250.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6253,7 +6253,7 @@
 		(uuid "f25b359f-4b9e-4910-9e21-891406913974")
 	)
 	(label "H8"
-		(at 223.52 245.11 180)
+		(at 223.52 234.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6273,7 +6273,7 @@
 		(uuid "f634e364-9689-48d9-bfef-f2264057978e")
 	)
 	(label "HB"
-		(at 223.52 240.03 180)
+		(at 223.52 242.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)

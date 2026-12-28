@@ -6962,7 +6962,7 @@
 		)
 		(uuid "08c5ca54-c123-4264-a4d6-986dc560d967")
 	)
-	(label "WRITE2"
+	(label "WRITE3"
 		(at 154.94 142.24 0)
 		(effects
 			(font
@@ -6972,7 +6972,7 @@
 		)
 		(uuid "094be5c3-6c57-46fe-b281-44e0ce715abc")
 	)
-	(label "WRITE5B"
+	(label "WRITE4B"
 		(at 114.3 269.24 0)
 		(effects
 			(font
@@ -6982,7 +6982,7 @@
 		)
 		(uuid "0b258b1c-6e24-4861-8da8-cdfba9b9b18e")
 	)
-	(label "WRITEBB"
+	(label "WRITE0B"
 		(at 231.14 279.4 0)
 		(effects
 			(font
@@ -6992,7 +6992,7 @@
 		)
 		(uuid "0ba14f48-f0cf-4871-824a-6d9220247c6c")
 	)
-	(label "WD0"
+	(label "WD3"
 		(at 59.69 76.2 0)
 		(effects
 			(font
@@ -7002,7 +7002,7 @@
 		)
 		(uuid "1cb65f19-d471-4e0a-8958-3e1fab9830f7")
 	)
-	(label "WRITE4"
+	(label "WRITE6"
 		(at 38.1 259.08 0)
 		(effects
 			(font
@@ -7012,7 +7012,27 @@
 		)
 		(uuid "2048e495-7e81-4a90-b34b-d165ef42380a")
 	)
-	(label "WRITE0B"
+	(label "RAM6"
+		(at 201.93 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24004a1c-7567-4d77-ada5-a7696b545508")
+	)
+	(label "RAM10"
+		(at 260.35 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26ac5cc5-3f71-4b5b-aa19-a9b10b9b2c7e")
+	)
+	(label "WRITE7B"
 		(at 55.88 137.16 0)
 		(effects
 			(font
@@ -7032,7 +7052,17 @@
 		)
 		(uuid "311df1b3-e1f7-4cde-952c-3bb7f7bcd98d")
 	)
-	(label "WRITE7"
+	(label "RAM7"
+		(at 85.09 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "336212f7-ca22-4d90-b1db-79ffec568b4e")
+	)
+	(label "WRITE0"
 		(at 213.36 274.32 0)
 		(effects
 			(font
@@ -7042,7 +7072,7 @@
 		)
 		(uuid "37037a24-1354-4943-85d8-8c91f246b9c8")
 	)
-	(label "WRITE3"
+	(label "WRITE1"
 		(at 213.36 147.32 0)
 		(effects
 			(font
@@ -7052,7 +7082,7 @@
 		)
 		(uuid "492f7248-0fa3-4808-a62d-4dfc22fdaa12")
 	)
-	(label "WRITE6B"
+	(label "WRITE2B"
 		(at 172.72 274.32 0)
 		(effects
 			(font
@@ -7062,7 +7092,27 @@
 		)
 		(uuid "50d986e1-e19d-4f6a-8e46-c64b48902e6d")
 	)
-	(label "WD1"
+	(label "RAM2"
+		(at 260.35 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "54de865a-fa83-4421-a168-b4d40f0c0291")
+	)
+	(label "RAM14"
+		(at 201.93 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "561f7e26-eee8-4ef2-bc81-443197bac5b9")
+	)
+	(label "WD2"
 		(at 59.69 128.27 0)
 		(effects
 			(font
@@ -7072,7 +7122,37 @@
 		)
 		(uuid "566aa289-4134-4234-9294-3090cd059b99")
 	)
-	(label "WRITE3B"
+	(label "RAM4"
+		(at 201.93 240.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5805b6c5-df82-4d2d-a0c4-a8d345960432")
+	)
+	(label "RAM13"
+		(at 85.09 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5838c767-5428-42b2-a703-ef368682900c")
+	)
+	(label "RAM1"
+		(at 143.51 240.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a71899a-3c97-486a-b54e-30888a723aa0")
+	)
+	(label "WRITE1B"
 		(at 231.14 152.4 0)
 		(effects
 			(font
@@ -7082,7 +7162,17 @@
 		)
 		(uuid "6151bb15-dce8-4c24-93e8-6a421b0cf5a4")
 	)
-	(label "WRITE1B"
+	(label "RAM15"
+		(at 85.09 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63bab7a9-601d-4a1c-8658-6760f63197fc")
+	)
+	(label "WRITE5B"
 		(at 114.3 142.24 0)
 		(effects
 			(font
@@ -7092,7 +7182,27 @@
 		)
 		(uuid "64fe082b-2e42-4b47-b5b0-ebf0b371f988")
 	)
-	(label "WRITE4B"
+	(label "RAM3"
+		(at 143.51 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69e304ee-8268-472a-8946-8047499744ac")
+	)
+	(label "RAM9"
+		(at 143.51 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c4c86f3-f30f-43e7-ac43-cc2f5da98781")
+	)
+	(label "WRITE6B"
 		(at 55.88 264.16 0)
 		(effects
 			(font
@@ -7102,7 +7212,7 @@
 		)
 		(uuid "72e728ce-fa8c-454e-a864-14f57c1cea6e")
 	)
-	(label "WRITE6"
+	(label "WRITE2"
 		(at 154.94 269.24 0)
 		(effects
 			(font
@@ -7111,6 +7221,26 @@
 			(justify left bottom)
 		)
 		(uuid "79d830cb-93a2-46b1-94e2-a0c99b2a988b")
+	)
+	(label "RAM12"
+		(at 201.93 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8134a0c7-384e-4925-88c9-ede94c6c3185")
+	)
+	(label "RAM0"
+		(at 260.35 240.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8518e4fc-875a-43f4-963e-a16a8c54015f")
 	)
 	(label "BITREADBAR0"
 		(at 92.71 30.48 0)
@@ -7122,7 +7252,7 @@
 		)
 		(uuid "8b511c60-a31a-45ae-8047-e3d14bf0e741")
 	)
-	(label "WD2"
+	(label "WD1"
 		(at 59.69 203.2 0)
 		(effects
 			(font
@@ -7132,7 +7262,17 @@
 		)
 		(uuid "a2c90cce-5a9d-4933-bebe-dc0037a3fd6f")
 	)
-	(label "WRITE1"
+	(label "RAM11"
+		(at 143.51 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a38d917d-6eef-4e24-af88-758473e00650")
+	)
+	(label "WRITE5"
 		(at 96.52 137.16 0)
 		(effects
 			(font
@@ -7142,7 +7282,7 @@
 		)
 		(uuid "a4257906-3bfc-4d3b-8de8-468d5be98dc5")
 	)
-	(label "WRITE5"
+	(label "WRITE4"
 		(at 96.52 264.16 0)
 		(effects
 			(font
@@ -7151,6 +7291,16 @@
 			(justify left bottom)
 		)
 		(uuid "a99e5d3b-2c36-4a87-a865-4cdd7d71674e")
+	)
+	(label "NORBYTE3"
+		(at 300.99 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b2e61375-7bd5-4e6d-a196-3c538d91b538")
 	)
 	(label "BITREADBAR1"
 		(at 151.13 30.48 0)
@@ -7162,7 +7312,7 @@
 		)
 		(uuid "b5a69da6-2be1-440e-9b85-3b386828424f")
 	)
-	(label "WD3"
+	(label "WD0"
 		(at 59.69 255.27 0)
 		(effects
 			(font
@@ -7182,7 +7332,27 @@
 		)
 		(uuid "b7da0aa5-814f-4a65-89b2-fe79c70e38fb")
 	)
-	(label "WRITE0"
+	(label "RAM5"
+		(at 85.09 240.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7e2afee-41e4-4665-972a-b5de38ae6b65")
+	)
+	(label "NORBYTE2"
+		(at 300.99 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c8960579-a7bb-4192-94ea-c654f942d788")
+	)
+	(label "WRITE7"
 		(at 38.1 132.08 0)
 		(effects
 			(font
@@ -7192,7 +7362,7 @@
 		)
 		(uuid "dd10ec3e-4fb3-45b5-bf1b-3268b9287f06")
 	)
-	(label "WRITE2B"
+	(label "WRITE3B"
 		(at 172.72 147.32 0)
 		(effects
 			(font
@@ -7202,7 +7372,37 @@
 		)
 		(uuid "ee83bb9f-687c-4062-9eaf-ca0d815457c7")
 	)
-	(hierarchical_label "WD1"
+	(label "RAM8"
+		(at 260.35 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f866cceb-91a1-406f-9cda-ed6da5717489")
+	)
+	(label "NORBYTE0"
+		(at 300.99 199.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fafe1e80-a1b6-453c-9403-7f16dc4aca6d")
+	)
+	(label "NORBYTE1"
+		(at 300.99 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fb4e5332-37d0-4b39-a4f1-81130dc58aad")
+	)
+	(hierarchical_label "WD2"
 		(shape input)
 		(at 31.75 128.27 180)
 		(effects
@@ -7237,7 +7437,7 @@
 	)
 	(hierarchical_label "POS3G"
 		(shape input)
-		(at 295.91 135.89 180)
+		(at 295.91 140.97 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7257,7 +7457,7 @@
 		)
 		(uuid "697e7078-0387-46fa-afd3-447cc875444c")
 	)
-	(hierarchical_label "WRITE4"
+	(hierarchical_label "WRITE6"
 		(shape input)
 		(at 31.75 264.16 180)
 		(effects
@@ -7268,7 +7468,7 @@
 		)
 		(uuid "6f95eef2-bd95-4782-b53d-392fcc455dc2")
 	)
-	(hierarchical_label "WRITE7"
+	(hierarchical_label "WRITE0"
 		(shape input)
 		(at 31.75 279.4 180)
 		(effects
@@ -7279,7 +7479,7 @@
 		)
 		(uuid "70c53a86-ea17-4ba5-a1cb-ce874152ee64")
 	)
-	(hierarchical_label "WRITE2"
+	(hierarchical_label "WRITE3"
 		(shape input)
 		(at 31.75 147.32 180)
 		(effects
@@ -7292,7 +7492,7 @@
 	)
 	(hierarchical_label "POS3GBAR"
 		(shape input)
-		(at 295.91 140.97 180)
+		(at 295.91 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7312,7 +7512,7 @@
 		)
 		(uuid "8e01f2aa-3779-4db0-8ee7-6aa991395902")
 	)
-	(hierarchical_label "WD0"
+	(hierarchical_label "WD3"
 		(shape input)
 		(at 31.75 76.2 180)
 		(effects
@@ -7323,7 +7523,7 @@
 		)
 		(uuid "902a9608-b7bc-47f0-92e7-e5b767233c0f")
 	)
-	(hierarchical_label "WD2"
+	(hierarchical_label "WD1"
 		(shape input)
 		(at 31.75 203.2 180)
 		(effects
@@ -7345,7 +7545,7 @@
 		)
 		(uuid "da3ae753-0e46-4e47-83ab-a50d8efde201")
 	)
-	(hierarchical_label "WRITE1"
+	(hierarchical_label "WRITE5"
 		(shape input)
 		(at 31.75 142.24 180)
 		(effects
@@ -7356,7 +7556,7 @@
 		)
 		(uuid "e3363928-cb3b-46fa-b4d4-de04dc02b8e5")
 	)
-	(hierarchical_label "WD3"
+	(hierarchical_label "WD0"
 		(shape input)
 		(at 31.75 255.27 180)
 		(effects
@@ -7367,7 +7567,7 @@
 		)
 		(uuid "e6454776-cbad-447f-806b-5e07c2c9ea3e")
 	)
-	(hierarchical_label "WRITE0"
+	(hierarchical_label "WRITE7"
 		(shape input)
 		(at 31.75 137.16 180)
 		(effects
@@ -7378,7 +7578,7 @@
 		)
 		(uuid "ec4ba6c5-5eca-4820-a7a5-911d55fb86b1")
 	)
-	(hierarchical_label "WRITE6"
+	(hierarchical_label "WRITE2"
 		(shape input)
 		(at 31.75 274.32 180)
 		(effects
@@ -7400,7 +7600,7 @@
 		)
 		(uuid "ed82b84b-bbc3-43bc-957f-40ef7ee57ac2")
 	)
-	(hierarchical_label "WRITE3"
+	(hierarchical_label "WRITE1"
 		(shape input)
 		(at 31.75 152.4 180)
 		(effects
@@ -7411,7 +7611,7 @@
 		)
 		(uuid "f0b05f3f-8e54-459a-9fd2-25a8fd752aa9")
 	)
-	(hierarchical_label "WRITE5"
+	(hierarchical_label "WRITE4"
 		(shape input)
 		(at 31.75 269.24 180)
 		(effects
