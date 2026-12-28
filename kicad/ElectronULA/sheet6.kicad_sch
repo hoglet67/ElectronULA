@@ -1080,6 +1080,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(text_box "DMB Fix: \nPOS3G / POS3GBAR had to be swapped cf the schematic to get the palette to simulate.\nThis could just be me misreading the schematic."
+		(exclude_from_sim no)
+		(at 308.61 134.62 0)
+		(size 26.67 24.13)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(color 255 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "c4200dec-5279-4796-ad8a-b8646d37af3e")
+	)
 	(junction
 		(at 90.17 49.53)
 		(diameter 0)
@@ -7437,7 +7459,7 @@
 	)
 	(hierarchical_label "POS3G"
 		(shape input)
-		(at 295.91 140.97 180)
+		(at 295.91 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7492,7 +7514,7 @@
 	)
 	(hierarchical_label "POS3GBAR"
 		(shape input)
-		(at 295.91 135.89 180)
+		(at 295.91 140.97 180)
 		(effects
 			(font
 				(size 1.27 1.27)
