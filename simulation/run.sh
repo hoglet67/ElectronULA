@@ -2,6 +2,7 @@
 
 python3 kicad_to_verilog.py --top ElectronULA ../kicad/ElectronULA/ElectronULA.net ElectronULA.v
 sed -i "s/inout wire CAPSLOCK/output wire CAPSLOCK/" ElectronULA.v
+sed -i "s/inout wire COUT/output wire COUT/" ElectronULA.v
 sed -i "s/inout wire CSYNCB/output wire CSYNCB/" ElectronULA.v
 sed -i "s/inout wire DO/output wire DO/" ElectronULA.v
 sed -i "s/inout wire HSB/output wire HSB/" ElectronULA.v

@@ -5,7 +5,7 @@ module ElectronULA_tb ();
    // Inputs
    reg [15:0]  AIX = 16'b0;
    reg [7:0]   DIX = 8'b0;
-   reg [3:0]   IRAM = 4'b1111;
+   reg [3:0]   IRAM = 4'b1100;
    reg [3:0]   KB = 4'b1111;
    reg         NMIBX = 1'b1;
    reg         PORBX = 1'b1;
@@ -26,6 +26,24 @@ module ElectronULA_tb ();
    wire        CAPSLOCK;
    wire        ROM0B;
    wire        POEB;
+   wire        COUT;
+
+   task do_write;
+      input [15:0] I_A;
+      input [7:0] I_D;
+      begin
+         // demonstrates driving external Global Reg
+         @(negedge COUT) #100;
+         AIX = I_A;
+         RWB = 1'b0;
+         @(posedge COUT) #100;
+         DIX = I_D;
+         @(negedge COUT) #100;
+         AIX = 16'h0000;
+         RWB = 1'b1;
+         DIX = 8'h00;
+      end
+   endtask
 
    always
      #31.25 S16MX = ~S16MX;
@@ -36,60 +54,19 @@ module ElectronULA_tb ();
       // 0011 0000 0000 0000
       // .HHH HHHL LL.. ....
 
-      #1000 DIX = 8'h00;
-      AIX = 16'hFE02;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
+      do_write(16'hFE02, 8'h00);
+      do_write(16'hFE03, 8'h18);
 
-      #1000 DIX = 8'h18;
-      AIX = 16'hFE03;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
+      do_write(16'hFE07, 8'hB0);  // Mode 6
 
-      #1000 DIX = 8'hB0; // Mode 6
-      AIX = 16'hFE07;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h11;
-      AIX = 16'hFE08;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h11;
-      AIX = 16'hFE09;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h00;
-      AIX = 16'hFE0A;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h00;
-      AIX = 16'hFE0B;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h00;
-      AIX = 16'hFE0C;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h00;
-      AIX = 16'hFE0D;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h00;
-      AIX = 16'hFE0E;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
-
-      #1000 DIX = 8'h00;
-      AIX = 16'hFE0F;
-      #1000 RWB = 1'b0;
-      #1000 RWB = 1'b1;
+      do_write(16'hFE08, 8'h11);  // Default Mode 0 Palette
+      do_write(16'hFE09, 8'h11);
+      do_write(16'hFE0A, 8'h00);
+      do_write(16'hFE0B, 8'h00);
+      do_write(16'hFE0C, 8'h00);
+      do_write(16'hFE0D, 8'h00);
+      do_write(16'hFE0E, 8'h00);
+      do_write(16'hFE0F, 8'h00);
 
       #70000000 ;
       $finish;
@@ -117,6 +94,7 @@ module ElectronULA_tb ();
       .BLUE(BLUE),
       .CAPSLOCK(CAPSLOCK),
       .CASB(CASB),
+      .COUT(COUT),
       .DIX0(DIX[0]),
       .DIX1(DIX[1]),
       .DIX2(DIX[2]),

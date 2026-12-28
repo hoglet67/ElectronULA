@@ -1,20 +1,21 @@
 [*]
 [*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
-[*] Sun Dec 27 16:20:11 2026
+[*] Mon Dec 28 21:12:48 2026
 [*]
 [dumpfile] "/home/dmb/git/hoglet67/ElectronULA/simulation/dump.vcd"
-[dumpfile_mtime] "Sun Dec 27 16:16:57 2026"
-[dumpfile_size] 441589528
+[dumpfile_mtime] "Mon Dec 28 20:53:39 2026"
+[dumpfile_size] 440493428
 [savefile] "/home/dmb/git/hoglet67/ElectronULA/simulation/signals.gtkw"
-[timestart] 21322000000
+[timestart] 29485852000
 [size] 1854 1121
 [pos] -1 -1
-*-28.799995 23041940000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+*-18.899996 29487618500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 [treeopen] ElectronULA_tb.
+[treeopen] ElectronULA_tb.UUT.
 [sst_width] 286
 [signals_width] 347
 [sst_expanded] 1
-[sst_vpaned_height] 207
+[sst_vpaned_height] 167
 @28
 ElectronULA_tb.UUT.S16MX
 ElectronULA_tb.UUT.MasterTiming_S1MB
@@ -38,7 +39,6 @@ ElectronULA_tb.UUT.MasterTiming_M640B
 ElectronULA_tb.UUT.MasterTiming_PIXEL1
 ElectronULA_tb.UUT.MasterTiming_PIXEL2
 ElectronULA_tb.UUT.MasterTiming_PIXEL3
-ElectronULA_tb.UUT.MasterTiming_COUT
 ElectronULA_tb.S16MX
 ElectronULA_tb.S16M13X
 @22
@@ -54,9 +54,7 @@ ElectronULA_tb.KB[3:0]
 ElectronULA_tb.IRAM[3:0]
 @28
 ElectronULA_tb.POEB
-@29
 ElectronULA_tb.ROM0B
-@28
 ElectronULA_tb.CAPSLOCK
 @22
 ElectronULA_tb.RA[7:0]
@@ -71,5 +69,51 @@ ElectronULA_tb.VA[14:0]
 ElectronULA_tb.RED
 ElectronULA_tb.GREEN
 ElectronULA_tb.BLUE
+ElectronULA_tb.UUT.Palette_Red_COLBAR
+ElectronULA_tb.UUT.Palette_Red_NORBYTE0
+ElectronULA_tb.UUT.Palette_Red_NORBYTE1
+ElectronULA_tb.UUT.Palette_Red_NORBYTE2
+ElectronULA_tb.UUT.Palette_Red_NORBYTE3
+ElectronULA_tb.UUT.Palette_BITREAD0
+ElectronULA_tb.UUT.Palette_BITREAD1
+ElectronULA_tb.UUT.Palette_BITREAD2
+ElectronULA_tb.UUT.Palette_BITREAD3
+ElectronULA_tb.UUT.Palette_BLANKING
+ElectronULA_tb.UUT.Palette_Blue_COLBAR
+ElectronULA_tb.UUT.Palette_Blue_NORBYTE0
+ElectronULA_tb.UUT.Palette_Blue_NORBYTE1
+ElectronULA_tb.UUT.Palette_Blue_NORBYTE2
+ElectronULA_tb.UUT.Palette_Blue_NORBYTE3
+ElectronULA_tb.UUT.Palette_Blue_RAM0
+ElectronULA_tb.UUT.Palette_Blue_RAM8
+ElectronULA_tb.UUT.Palette_Green_COLBAR
+ElectronULA_tb.UUT.Palette_Green_NORBYTE0
+ElectronULA_tb.UUT.Palette_Green_NORBYTE1
+ElectronULA_tb.UUT.Palette_Green_NORBYTE2
+ElectronULA_tb.UUT.Palette_Green_NORBYTE3
+ElectronULA_tb.UUT.Palette_Green_RAM0
+ElectronULA_tb.UUT.Palette_Green_RAM8
+ElectronULA_tb.UUT.Palette_POS1G
+@29
+ElectronULA_tb.UUT.Palette_POS3G
+@28
+ElectronULA_tb.UUT.Palette_POS5G
+ElectronULA_tb.UUT.Palette_Q7BAR
+ElectronULA_tb.UUT.Palette_Red_COLBAR
+ElectronULA_tb.UUT.Palette_Red_NORBYTE0
+ElectronULA_tb.UUT.Palette_Red_NORBYTE1
+ElectronULA_tb.UUT.Palette_Red_NORBYTE2
+ElectronULA_tb.UUT.Palette_Red_NORBYTE3
+ElectronULA_tb.UUT.Palette_Red_RAM0
+ElectronULA_tb.UUT.Palette_Red_RAM8
+ElectronULA_tb.UUT.Palette_BITREAD0
+ElectronULA_tb.UUT.Palette_BITREAD1
+ElectronULA_tb.UUT.Palette_BITREAD2
+ElectronULA_tb.UUT.Palette_BITREAD3
+ElectronULA_tb.UUT.Palette_BITREADBAR0
+ElectronULA_tb.UUT.Palette_BITREADBAR1
+ElectronULA_tb.UUT.Palette_BITREADBAR2
+ElectronULA_tb.UUT.Palette_BITREADBAR3
+ElectronULA_tb.UUT.S4COLB
 [pattern_trace] 1
 [pattern_trace] 0
