@@ -1,21 +1,21 @@
 [*]
 [*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
-[*] Mon Dec 28 21:12:48 2026
+[*] Thu Dec 31 16:52:19 2026
 [*]
 [dumpfile] "/home/dmb/git/hoglet67/ElectronULA/simulation/dump.vcd"
-[dumpfile_mtime] "Mon Dec 28 20:53:39 2026"
-[dumpfile_size] 440493428
+[dumpfile_mtime] "Thu Dec 31 16:47:26 2026"
+[dumpfile_size] 552046713
 [savefile] "/home/dmb/git/hoglet67/ElectronULA/simulation/signals.gtkw"
-[timestart] 29485852000
+[timestart] 19514120000
 [size] 1854 1121
 [pos] -1 -1
-*-18.899996 29487618500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+*-21.899996 19522767500 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 [treeopen] ElectronULA_tb.
 [treeopen] ElectronULA_tb.UUT.
 [sst_width] 286
 [signals_width] 347
 [sst_expanded] 1
-[sst_vpaned_height] 167
+[sst_vpaned_height] 158
 @28
 ElectronULA_tb.UUT.S16MX
 ElectronULA_tb.UUT.MasterTiming_S1MB
@@ -94,9 +94,9 @@ ElectronULA_tb.UUT.Palette_Green_NORBYTE3
 ElectronULA_tb.UUT.Palette_Green_RAM0
 ElectronULA_tb.UUT.Palette_Green_RAM8
 ElectronULA_tb.UUT.Palette_POS1G
-@29
+>132767500
 ElectronULA_tb.UUT.Palette_POS3G
-@28
+>0
 ElectronULA_tb.UUT.Palette_POS5G
 ElectronULA_tb.UUT.Palette_Q7BAR
 ElectronULA_tb.UUT.Palette_Red_COLBAR

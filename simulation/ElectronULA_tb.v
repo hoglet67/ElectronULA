@@ -1,22 +1,24 @@
 `timescale 1ns / 10ps
 
-
 module ElectronULA_tb ();
    // Inputs
    reg [15:0]  AIX = 16'b0;
    reg [7:0]   DIX = 8'b0;
-   reg [3:0]   IRAM = 4'b1100;
    reg [3:0]   KB = 4'b1111;
    reg         NMIBX = 1'b1;
    reg         PORBX = 1'b1;
    reg         RWB = 1'b1;
    reg         S16MX = 1'b1;
    reg         S16M13X = 1'b0;
+   wire [3:0]  IRAM;
    // Outputs
    wire [14:0] VA;
    wire        RED;
    wire        GREEN;
    wire        BLUE;
+   wire        CSYNCB;
+   wire        HSB;
+   wire        VSB;
    wire        RASB;
    wire        CASB;
    wire        RWEB;
@@ -27,18 +29,19 @@ module ElectronULA_tb ();
    wire        ROM0B;
    wire        POEB;
    wire        COUT;
+   wire [7:0]  DO;
 
    task do_write;
       input [15:0] I_A;
       input [7:0] I_D;
       begin
          // demonstrates driving external Global Reg
-         @(negedge COUT) #100;
+         @(negedge COUT) #50;
          AIX = I_A;
          RWB = 1'b0;
-         @(posedge COUT) #100;
+         @(posedge COUT) #50;
          DIX = I_D;
-         @(negedge COUT) #100;
+         @(negedge COUT) #50;
          AIX = 16'h0000;
          RWB = 1'b1;
          DIX = 8'h00;
@@ -50,12 +53,22 @@ module ElectronULA_tb ();
 
    initial begin
       $dumpvars();
-      // set screen start address to 3000 hex
-      // 0011 0000 0000 0000
+
+      do_write(16'h6008, 8'hFF);
+      do_write(16'h6010, 8'hAA);
+      do_write(16'h6018, 8'hA5);
+      do_write(16'h6020, 8'h5A);
+      do_write(16'h6018, 8'h55);
+      do_write(16'h6030, 8'h33);
+      do_write(16'h6038, 8'h55);
+      do_write(16'h6040, 8'hFF);
+
+      // set screen start address to 6000 hex
+      // 0110 0000 0000 0000
       // .HHH HHHL LL.. ....
 
       do_write(16'hFE02, 8'h00);
-      do_write(16'hFE03, 8'h18);
+      do_write(16'hFE03, 8'h30);
 
       do_write(16'hFE07, 8'hB0);  // Mode 6
 
@@ -95,6 +108,7 @@ module ElectronULA_tb ();
       .CAPSLOCK(CAPSLOCK),
       .CASB(CASB),
       .COUT(COUT),
+      .CSYNCB(CSYNCB),
       .DIX0(DIX[0]),
       .DIX1(DIX[1]),
       .DIX2(DIX[2]),
@@ -103,7 +117,16 @@ module ElectronULA_tb ();
       .DIX5(DIX[5]),
       .DIX6(DIX[6]),
       .DIX7(DIX[7]),
+      .DO0(DO[0]),
+      .DO1(DO[1]),
+      .DO2(DO[2]),
+      .DO3(DO[3]),
+      .DO4(DO[4]),
+      .DO5(DO[5]),
+      .DO6(DO[6]),
+      .DO7(DO[7]),
       .GREEN(GREEN),
+      .HSB(HSB),
       .IRAM0(IRAM[0]),
       .IRAM1(IRAM[1]),
       .IRAM2(IRAM[2]),
@@ -149,6 +172,18 @@ module ElectronULA_tb ();
       .VA11(VA[11]),
       .VA12(VA[12]),
       .VA13(VA[13]),
-      .VA14(VA[14])
+      .VA14(VA[14]),
+      .VSB(VSB)
       );
+
+   DRAM ram
+     (
+      .RASB(RASB),
+      .CASB(CASB),
+      .RWEB(RWEB),
+      .RA(RA),
+      .DIN(ORAM),
+      .DOUT(IRAM)
+      );
+
 endmodule
