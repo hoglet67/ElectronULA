@@ -1210,10 +1210,10 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "DMB Fix: These two gates were hand drawn on original schematic and are needed for correct operation of the shift register."
+	(text_box "DMB NOTE:\nThis sheet adopts several of the pencil drawn annotations from the original schematics:\n- Add two inverters in the LOAD signal path\n  (needed for correct operation of shift register)\n- Use CMCLK to generate RASB\n- Use CMCLK to clock CPUVDUB DFF\n- Use CMCLK to set CHOLD SR Latch\n  (needed for DRAM writes and reads to work)"
 		(exclude_from_sim no)
-		(at 288.29 119.38 0)
-		(size 53.34 8.89)
+		(at 294.64 52.07 0)
+		(size 88.9 24.13)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0.508)
@@ -1230,7 +1230,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "dab6bc8f-bff6-432b-a1b7-34085680cdd2")
+		(uuid "ce43aeec-6915-442c-a2af-830727a7ccb4")
 	)
 	(junction
 		(at 198.12 217.17)
@@ -1473,6 +1473,12 @@
 		(uuid "847b5f6a-7268-4181-98ae-9fb0331945c7")
 	)
 	(junction
+		(at 228.6 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84de46a2-9440-41ab-9302-da90d9569784")
+	)
+	(junction
 		(at 215.9 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1575,12 +1581,6 @@
 		(uuid "c4b1e5bf-7336-46f6-a564-0f726efa60d5")
 	)
 	(junction
-		(at 205.74 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c5769f5c-99b1-45be-9f77-ce0148c97897")
-	)
-	(junction
 		(at 306.07 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1645,12 +1645,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eda7db89-8ae5-456f-9702-0189c7443b68")
-	)
-	(junction
-		(at 195.58 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f312b358-5814-46d3-be73-84b6e109793b")
 	)
 	(junction
 		(at 231.14 186.69)
@@ -1965,16 +1959,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 153.67) (xy 195.58 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1275c8eb-8d4e-452c-adf4-088dc7273e23")
-	)
-	(wire
-		(pts
 			(xy 196.85 246.38) (xy 196.85 273.05)
 		)
 		(stroke
@@ -2142,6 +2126,16 @@
 			(type default)
 		)
 		(uuid "21130d04-1c6a-4883-ad6e-b9d1a2a9d890")
+	)
+	(wire
+		(pts
+			(xy 228.6 200.66) (xy 228.6 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21420d81-38f2-4e7d-83ed-c3455eee288b")
 	)
 	(wire
 		(pts
@@ -2705,16 +2699,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 200.66) (xy 158.75 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40a2ef76-a7fb-4686-a0d1-43fa31a683f2")
-	)
-	(wire
-		(pts
 			(xy 123.19 63.5) (xy 123.19 72.39)
 		)
 		(stroke
@@ -2832,6 +2816,16 @@
 			(type default)
 		)
 		(uuid "481c8f7a-20ec-425b-b306-a0165a82a5c6")
+	)
+	(wire
+		(pts
+			(xy 228.6 148.59) (xy 245.11 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49492b7e-608b-47e7-bc57-811e758f4f83")
 	)
 	(wire
 		(pts
@@ -3355,6 +3349,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 200.66) (xy 158.75 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68dd31f4-788d-4b73-8f2d-a1fb2c166a5a")
+	)
+	(wire
+		(pts
 			(xy 93.98 128.27) (xy 93.98 129.54)
 		)
 		(stroke
@@ -3655,16 +3659,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 151.13) (xy 241.3 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "796298f9-95fc-4465-a917-dcbae2dde495")
-	)
-	(wire
-		(pts
 			(xy 100.33 233.68) (xy 100.33 252.73)
 		)
 		(stroke
@@ -3802,6 +3796,16 @@
 			(type default)
 		)
 		(uuid "844e70de-5c37-4d9e-b42f-86e38e53eb58")
+	)
+	(wire
+		(pts
+			(xy 228.6 200.66) (xy 269.24 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85b1197a-487c-4cc1-930f-52225bec03ad")
 	)
 	(wire
 		(pts
@@ -4415,7 +4419,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 139.7) (xy 195.58 151.13)
+			(xy 195.58 139.7) (xy 195.58 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4442,16 +4446,6 @@
 			(type default)
 		)
 		(uuid "abcfec48-a5e2-4233-a53a-419fc6ec1100")
-	)
-	(wire
-		(pts
-			(xy 205.74 137.16) (xy 205.74 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad230b7a-5396-470d-b573-3d46eb8bf14f")
 	)
 	(wire
 		(pts
@@ -4892,16 +4886,6 @@
 			(type default)
 		)
 		(uuid "c7cababd-c3b7-44ff-970a-5b4bbef9c85f")
-	)
-	(wire
-		(pts
-			(xy 205.74 146.05) (xy 241.3 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7fe7709-fafa-4974-9a79-815b56655b00")
 	)
 	(wire
 		(pts
@@ -5355,7 +5339,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 146.05) (xy 205.74 148.59)
+			(xy 205.74 137.16) (xy 205.74 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6133,6 +6117,16 @@
 		)
 		(uuid "3faf0525-766a-4c90-ac08-3aef0c40f95e")
 	)
+	(label "CMCLK"
+		(at 245.11 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "426eeef6-d36d-44d6-bb04-e5ef57ac49cf")
+	)
 	(label "SM2"
 		(at 344.17 26.67 0)
 		(effects
@@ -6272,16 +6266,6 @@
 			(justify left bottom)
 		)
 		(uuid "5b646e95-14f6-4431-a19e-f1ab13a8f617")
-	)
-	(label "S16BY8B2"
-		(at 241.3 151.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5c5568f4-a930-4344-ba96-11565085e279")
 	)
 	(label "S16BY8B"
 		(at 153.67 46.99 0)
@@ -6882,16 +6866,6 @@
 			(justify left bottom)
 		)
 		(uuid "c783296e-98ab-4255-a872-22221cdfb446")
-	)
-	(label "S16BY4B2"
-		(at 241.3 146.05 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c8197e5c-0fbe-48c6-a775-6c26bb8995fa")
 	)
 	(label "CHOLDB"
 		(at 307.34 246.38 180)
@@ -11770,6 +11744,76 @@
 	)
 	(symbol
 		(lib_id "Primitives:INV")
+		(at 252.73 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b2759084-3c24-48a8-929f-ec6ffaf4ff43")
+		(property "Reference" "U49"
+			(at 247.65 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "INV"
+			(at 252.73 145.796 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1A1"
+			(at 249.936 148.59 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ea0146d-6928-487d-81e2-ee69a0210312")
+		)
+		(pin "2"
+			(uuid "9d32bff1-03b7-4a3d-bbb9-52de64785c9e")
+		)
+		(instances
+			(project "ElectronULA"
+				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/98dd0984-7423-4f2c-be8c-8025c7960c6a"
+					(reference "U49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Primitives:INV")
 		(at 46.99 259.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12495,80 +12539,6 @@
 			(project "ElectronULA"
 				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/98dd0984-7423-4f2c-be8c-8025c7960c6a"
 					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Primitives:NOR2")
-		(at 248.92 148.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dae95d11-eea8-47d1-9d96-47fc94a8e57d")
-		(property "Reference" "U49"
-			(at 243.84 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "NOR2"
-			(at 248.92 148.59 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "1A1"
-			(at 248.92 148.59 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "035a30d5-3662-4662-9370-2667d3f70786")
-		)
-		(pin "3"
-			(uuid "a01e6840-c270-44b5-9a94-3f1a2d2396d7")
-		)
-		(pin "2"
-			(uuid "388db2a6-1495-4240-bccd-d91a1683514e")
-		)
-		(instances
-			(project "ElectronULA"
-				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/98dd0984-7423-4f2c-be8c-8025c7960c6a"
-					(reference "U49")
 					(unit 1)
 				)
 			)
