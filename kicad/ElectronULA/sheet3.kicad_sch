@@ -2208,7 +2208,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 201.93) (xy 44.45 201.93)
+			(xy 30.48 201.93) (xy 44.45 201.93)
 		)
 		(stroke
 			(width 0)
@@ -2648,7 +2648,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 196.85) (xy 44.45 196.85)
+			(xy 30.48 196.85) (xy 44.45 196.85)
 		)
 		(stroke
 			(width 0)
@@ -4656,6 +4656,16 @@
 		)
 		(uuid "13f62d46-2fd6-4b73-bdd0-1a7fb4adaaf2")
 	)
+	(label "CASSOFF"
+		(at 33.02 196.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1486062d-fbd5-492f-8c92-6c2a96276df2")
+	)
 	(label "ECNT2"
 		(at 279.4 238.76 180)
 		(effects
@@ -5466,6 +5476,16 @@
 		)
 		(uuid "f902b5d0-b91a-4044-8951-a90bca6cb032")
 	)
+	(label "S8K6B"
+		(at 33.02 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa5cab6b-3c57-4c36-b52b-07af476b2546")
+	)
 	(label "TDRE"
 		(at 213.36 125.73 180)
 		(effects
@@ -5486,9 +5506,9 @@
 		)
 		(uuid "fe29f8c7-8404-4a13-917b-361c546dd088")
 	)
-	(hierarchical_label "8K6B"
+	(hierarchical_label "S8K6B"
 		(shape input)
-		(at 38.1 201.93 180)
+		(at 30.48 201.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5519,9 +5539,9 @@
 		)
 		(uuid "75d43ab7-6b81-4956-b763-d39ddf229edc")
 	)
-	(hierarchical_label "CASXXX"
+	(hierarchical_label "CASSOFF"
 		(shape input)
-		(at 38.1 196.85 180)
+		(at 30.48 196.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
