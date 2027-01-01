@@ -1293,12 +1293,6 @@
 		(uuid "2c172ea0-72c8-4383-9990-7ad38cf1a20a")
 	)
 	(junction
-		(at 48.26 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "322985ec-b028-4aa0-9f52-e10a1c6ce583")
-	)
-	(junction
 		(at 231.14 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2196,16 +2190,6 @@
 			(type default)
 		)
 		(uuid "24611d6c-9824-4e08-935a-bfe43649a446")
-	)
-	(wire
-		(pts
-			(xy 48.26 133.35) (xy 48.26 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24647901-67d0-4049-8a4e-9224fef0545a")
 	)
 	(wire
 		(pts
@@ -4019,16 +4003,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 139.7) (xy 48.26 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "961df824-118c-4153-b952-7cecf31371df")
-	)
-	(wire
-		(pts
 			(xy 297.18 180.34) (xy 306.07 180.34)
 		)
 		(stroke
@@ -5827,16 +5801,6 @@
 		)
 		(uuid "0293bf4c-cc7e-433d-b477-5b94df5ccf9a")
 	)
-	(label "RST"
-		(at 30.48 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "051605a8-8bfa-4d24-b5c9-7cdceb8a387a")
-	)
 	(label "M160B"
 		(at 104.14 142.24 0)
 		(effects
@@ -6097,7 +6061,7 @@
 		)
 		(uuid "397adc6f-72af-443f-9c72-f83ccda1ee37")
 	)
-	(label "RSTB"
+	(label "RST"
 		(at 30.48 133.35 0)
 		(effects
 			(font
@@ -7327,17 +7291,6 @@
 		)
 		(uuid "52e69d44-c204-4e36-a092-10b71bf47649")
 	)
-	(hierarchical_label "RST"
-		(shape output)
-		(at 27.94 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6de8efaf-3218-4816-8346-0694fbd0cc71")
-	)
 	(hierarchical_label "PCPUB"
 		(shape input)
 		(at 167.64 273.05 270)
@@ -7349,7 +7302,7 @@
 		)
 		(uuid "72d14a25-71aa-41a7-8f81-cdabceb9b88c")
 	)
-	(hierarchical_label "RSTB"
+	(hierarchical_label "RST"
 		(shape output)
 		(at 27.94 133.35 180)
 		(effects

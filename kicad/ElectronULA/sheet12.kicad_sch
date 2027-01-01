@@ -8350,6 +8350,16 @@
 		)
 		(uuid "50cd0de3-94cf-44d8-9332-5c1d5f75b4d9")
 	)
+	(label "RST"
+		(at 81.28 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5166fef8-cc58-4cc0-b825-3e3f5608bad4")
+	)
 	(label "MSEL6"
 		(at 232.41 234.95 0)
 		(effects
@@ -9500,7 +9510,7 @@
 		)
 		(uuid "62e94169-7db8-40cb-bde0-243959234e97")
 	)
-	(hierarchical_label "PORBX"
+	(hierarchical_label "RST"
 		(shape input)
 		(at 81.28 90.17 90)
 		(effects
