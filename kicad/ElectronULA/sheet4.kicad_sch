@@ -11,6 +11,214 @@
 		(comment 2 "Sheet 4")
 	)
 	(lib_symbols
+		(symbol "Primitives:DFFR"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -5.08 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "DFFR"
+				(at 0 0 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "1A1"
+				(at 0 3.302 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DFFR_0_1"
+				(polyline
+					(pts
+						(xy -3.81 -5.08) (xy -3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy -3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -5.08) (xy -3.81 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -5.08) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DFFR_1_1"
+				(text "R"
+					(at 0 -4.064 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 2.54 0)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted_clock
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "R"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 6.35 2.54 180)
+					(length 2.54)
+					(name "Q"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output inverted
+					(at 6.35 -2.54 180)
+					(length 2.54)
+					(name "NQ"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Primitives:DLATCH"
 			(pin_numbers
 				(hide yes)
@@ -1834,6 +2042,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VCC"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 215.9 254)
@@ -2028,12 +2361,6 @@
 		(uuid "68709d5f-2fb4-43ea-be1e-be19298b388c")
 	)
 	(junction
-		(at 279.4 208.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6bd24c85-911f-416f-9b2f-0ac42611f8d4")
-	)
-	(junction
 		(at 214.63 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2110,6 +2437,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac8e2d12-6f59-41d9-94bb-cb29342650f8")
+	)
+	(junction
+		(at 279.4 210.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9a197c7-152c-4ca1-a8e9-9bcdbbfda03f")
 	)
 	(junction
 		(at 290.83 119.38)
@@ -2572,7 +2905,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 208.28) (xy 287.02 208.28)
+			(xy 279.4 210.82) (xy 287.02 210.82)
 		)
 		(stroke
 			(width 0)
@@ -3282,7 +3615,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 208.28) (xy 279.4 210.82)
+			(xy 279.4 193.04) (xy 279.4 210.82)
 		)
 		(stroke
 			(width 0)
@@ -4412,6 +4745,16 @@
 	)
 	(wire
 		(pts
+			(xy 287.02 205.74) (xy 284.48 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8edc601d-ee3f-49f4-a850-610eecac2606")
+	)
+	(wire
+		(pts
 			(xy 55.88 91.44) (xy 222.25 91.44)
 		)
 		(stroke
@@ -4679,16 +5022,6 @@
 			(type default)
 		)
 		(uuid "abff503e-442d-413b-bb18-b99c211ae9e1")
-	)
-	(wire
-		(pts
-			(xy 279.4 208.28) (xy 279.4 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad6f580e-e049-4683-8b46-2a80bff581c7")
 	)
 	(wire
 		(pts
@@ -5640,6 +5973,16 @@
 		)
 		(uuid "fae3ca47-d217-405f-b205-64c8af45b78d")
 	)
+	(wire
+		(pts
+			(xy 284.48 203.2) (xy 284.48 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1ff459-e8dd-4587-aa42-cef7a2a2e413")
+	)
 	(bus
 		(pts
 			(xy 63.5 266.7) (xy 88.9 266.7)
@@ -5669,16 +6012,6 @@
 			(type default)
 		)
 		(uuid "fe94e61d-e250-493d-8c1d-a72382eafe5e")
-	)
-	(label "CNT8B"
-		(at 287.02 208.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "04970cad-c158-4e41-ba59-60c36c7a0363")
 	)
 	(label "CNT9B"
 		(at 334.01 107.95 180)
@@ -7130,6 +7463,72 @@
 			(project "ElectronULA"
 				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/00721091-bfd0-4cc5-86f8-b7445c0326df"
 					(reference "U900")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 284.48 203.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00aeff6c-ec88-477b-9e2b-03651b7ebe6f")
+		(property "Reference" "#PWR010"
+			(at 284.48 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 284.48 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 284.48 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2c151dd4-af2b-4afe-866e-97f67e2306b0")
+		)
+		(instances
+			(project ""
+				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/00721091-bfd0-4cc5-86f8-b7445c0326df"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -10264,6 +10663,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Primitives:DFFR")
+		(at 293.37 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "777c53cf-06b6-4e30-9d06-53dbd0dbf9f2")
+		(property "Reference" "U886"
+			(at 288.29 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "DFFR"
+			(at 293.37 208.28 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 293.37 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1A1"
+			(at 293.37 204.978 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7d7a5607-140f-4ad3-ae17-c00979ef14bb")
+		)
+		(pin "5"
+			(uuid "e530bb6c-9ec3-4407-b8b1-81ea80109172")
+		)
+		(pin "3"
+			(uuid "b689df32-7091-441b-a69c-3a6777daf858")
+		)
+		(pin "4"
+			(uuid "d0caebf7-1b25-49d1-a7b2-3fa6b1c0f5bd")
+		)
+		(pin "1"
+			(uuid "e1935836-71e1-46d5-be3b-c0e2c7863606")
+		)
+		(instances
+			(project ""
+				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/00721091-bfd0-4cc5-86f8-b7445c0326df"
+					(reference "U886")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Primitives:DLATCH")
 		(at 304.8 41.91 0)
 		(unit 1)
@@ -11094,82 +11572,6 @@
 			(project "ElectronULA"
 				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/00721091-bfd0-4cc5-86f8-b7445c0326df"
 					(reference "U905")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Primitives:TFFR")
-		(at 293.37 208.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e0a6f891-e41b-493f-aae5-c43ab45de214")
-		(property "Reference" "U886"
-			(at 288.29 200.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "TFFR"
-			(at 293.37 208.28 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 293.37 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 293.37 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "1A1"
-			(at 293.37 204.978 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "ba1519d5-78e2-489d-ba74-f2738fe2b16a")
-		)
-		(pin "4"
-			(uuid "7968f27d-d3c3-4cff-af3f-76a5afaf3428")
-		)
-		(pin "1"
-			(uuid "1bafaddc-b33e-4a71-b6b8-742325204b01")
-		)
-		(pin "2"
-			(uuid "66cbf285-b5c3-4567-abe8-9d19eb5542ba")
-		)
-		(instances
-			(project "ElectronULA"
-				(path "/0374c051-fbf7-4cd3-8d59-36204d6c92f7/00721091-bfd0-4cc5-86f8-b7445c0326df"
-					(reference "U886")
 					(unit 1)
 				)
 			)
