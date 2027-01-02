@@ -7760,7 +7760,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "NOR2"
+		(property "Value" "NOR3"
 			(at 344.17 210.82 0)
 			(do_not_autoplace yes)
 			(effects
@@ -8664,7 +8664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "NOR2"
+		(property "Value" "NOR3"
 			(at 83.82 111.76 0)
 			(do_not_autoplace yes)
 			(effects
@@ -9117,7 +9117,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "NOR2"
+		(property "Value" "XOR2"
 			(at 86.36 48.26 0)
 			(do_not_autoplace yes)
 			(effects

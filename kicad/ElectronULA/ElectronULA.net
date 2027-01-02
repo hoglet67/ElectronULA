@@ -1,7 +1,7 @@
 (export (version "E")
   (design
     (source "/home/dmb/git/hoglet67/ElectronULA/kicad/ElectronULA/ElectronULA.kicad_sch")
-    (date "2027-01-01T18:52:12+0000")
+    (date "2027-01-02T11:43:35+0000")
     (tool "Eeschema 9.0.7")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block
@@ -320,7 +320,7 @@
       (sheetpath (names "/") (tstamps "/"))
       (tstamps "6bd8f1a5-b025-4605-8d8f-6cfd653d3b95"))
     (comp (ref "J7")
-      (value "Conn_01x20_Pin")
+      (value "Conn_01x04_Pin")
       (datasheet "~")
       (description "Generic connector, single row, 01x04, script generated")
       (fields
@@ -440,7 +440,7 @@
       (sheetpath (names "/") (tstamps "/"))
       (tstamps "dcbd894a-d52f-44b5-8318-958663d2e3f7"))
     (comp (ref "J15")
-      (value "Conn_01x03_Pin")
+      (value "Conn_01x02_Pin")
       (datasheet "~")
       (description "Generic connector, single row, 01x02, script generated")
       (fields
@@ -2630,7 +2630,7 @@
       (sheetpath (names "/Counter/") (tstamps "/00721091-bfd0-4cc5-86f8-b7445c0326df/"))
       (tstamps "a3d7b430-221d-40da-bc05-d853604e17d1"))
     (comp (ref "U873")
-      (value "NOR4")
+      (value "NOR7")
       (description "1A1")
       (fields
         (field (name "Footprint"))
@@ -6230,7 +6230,7 @@
       (sheetpath (names "/CassetteInput/") (tstamps "/792567b5-ec32-48f2-8e87-580f3257cef5/"))
       (tstamps "c1363e6b-6e32-490d-acfa-16a8c67a8798"))
     (comp (ref "U913")
-      (value "NOR2")
+      (value "XOR2")
       (description "1A1")
       (fields
         (field (name "Footprint"))
@@ -6290,7 +6290,7 @@
       (sheetpath (names "/CassetteInput/") (tstamps "/792567b5-ec32-48f2-8e87-580f3257cef5/"))
       (tstamps "abcc19f6-7cca-4910-914a-2a6c238d37c1"))
     (comp (ref "U918")
-      (value "NOR2")
+      (value "NOR3")
       (description "1A1")
       (fields
         (field (name "Footprint"))
@@ -6698,7 +6698,7 @@
       (sheetpath (names "/CassetteInput/") (tstamps "/792567b5-ec32-48f2-8e87-580f3257cef5/"))
       (tstamps "8e60b3dd-c2ec-4b54-b5df-99881cf98a37"))
     (comp (ref "U952")
-      (value "NOR2")
+      (value "NOR3")
       (description "1A1")
       (fields
         (field (name "Footprint"))
@@ -7046,7 +7046,7 @@
       (sheetpath (names "/ProcessorData/") (tstamps "/abe14061-f2cf-48a4-8ec7-98140e758f57/"))
       (tstamps "1fbe3576-13bd-4c08-9adc-0c569971a906"))
     (comp (ref "U301")
-      (value "NOR4")
+      (value "NOR3")
       (description "1A1")
       (fields
         (field (name "Footprint"))
@@ -7058,7 +7058,7 @@
       (sheetpath (names "/ProcessorData/") (tstamps "/abe14061-f2cf-48a4-8ec7-98140e758f57/"))
       (tstamps "04cda520-514d-46f1-970c-99bf46b368ec"))
     (comp (ref "U302")
-      (value "NOR4")
+      (value "NOR3")
       (description "1A1")
       (fields
         (field (name "Footprint"))
@@ -7070,7 +7070,7 @@
       (sheetpath (names "/ProcessorData/") (tstamps "/abe14061-f2cf-48a4-8ec7-98140e758f57/"))
       (tstamps "ec667a8c-d544-45f1-88cc-d44b5b5e51b5"))
     (comp (ref "U303")
-      (value "NOR4")
+      (value "NOR3")
       (description "1A1")
       (fields
         (field (name "Footprint"))
@@ -7082,7 +7082,7 @@
       (sheetpath (names "/ProcessorData/") (tstamps "/abe14061-f2cf-48a4-8ec7-98140e758f57/"))
       (tstamps "dd19ff64-bc98-4319-bba5-2e52c95b972b"))
     (comp (ref "U304")
-      (value "NOR4")
+      (value "NOR3")
       (description "1A1")
       (fields
         (field (name "Footprint"))

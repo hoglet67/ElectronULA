@@ -11724,7 +11724,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x20_Pin"
+		(property "Value" "Conn_01x04_Pin"
 			(at 41.91 242.57 90)
 			(effects
 				(font
@@ -12463,7 +12463,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "Conn_01x02_Pin"
 			(at 134.62 66.04 90)
 			(effects
 				(font
